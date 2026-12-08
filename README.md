@@ -78,6 +78,12 @@ python score.py
 python build_dashboard.py
 ```
 
+## Ask Claude about the radar (MCP server)
+
+`mcp_server.py` lets Claude or any other MCP client answer questions about the live radar data, such as "what are the top 3 backup risks, and why?" Its tools give a summary, the top risks by category, a search by vendor or product, the EU-only list and a score breakdown for any CVE.
+
+It needs `pip install mcp`. The repository's `.mcp.json` registers it for Claude Code.
+
 ## Data sources
 
 - [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
