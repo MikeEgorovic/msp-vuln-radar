@@ -1,0 +1,38 @@
+{
+    "Remote management": [
+      {"vendor": "ConnectWise"},
+      {"vendor": "Kaseya"},
+      {"vendor": "N-able"},
+      {"vendor": "SolarWinds"},
+      {"vendor": "SimpleHelp"},
+      {"vendor": "BeyondTrust"},
+      {"vendor": "TeamViewer"}
+    ],
+    "Firewalls": [
+      {"vendor": "SonicWall"},
+      {"vendor": "Fortinet"},
+      {"vendor": "Palo Alto Networks"},
+      {"vendor": "Sophos"},
+      {"vendor": "WatchGuard"},
+      {"vendor": "Zyxel"},
+      {"vendor": "Check Point"},
+      {"vendor": "Juniper"},
+      {"vendor": "Barracuda"},
+      {"vendor": "Cisco", "products": ["Adaptive Security", "Firepower", "Secure Firewall"]}
+    ],
+    "VPNs": [
+      {"vendor": "Ivanti"},
+      {"vendor": "Pulse Secure"},
+      {"vendor": "Citrix"},
+      {"vendor": "Cisco", "products": ["AnyConnect"]}
+    ],
+    "Backup": [
+      {"vendor": "Veeam"},
+      {"vendor": "Acronis"},
+      {"vendor": "Veritas"},
+      {"vendor": "Commvault"},
+      {"vendor": "NAKIVO"},
+      {"vendor": "Arcserve"}
+    ]
+  }
+  
