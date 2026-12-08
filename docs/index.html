@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSP Stack Vulnerability Radar</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; color: #202124; background: #f8f9fa; }
+  header { background: #0b1f33; color: white; padding: 32px 24px; }
+  header h1 { margin: 0 0 8px; font-size: 28px; }
+  header p { margin: 0; opacity: .85; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+  h2 { margin-top: 40px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 12px; }
+  .card { background: white; border-radius: 8px; padding: 16px 20px; min-width: 140px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .num { font-size: 30px; font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e8eaed; vertical-align: top; font-size: 14px; }
+  th { background: #f1f3f4; }
+  td:nth-child(2), td:nth-child(5) { white-space: nowrap; }
+  .score { display: inline-block; min-width: 36px; text-align: center; color: white; font-weight: 700; border-radius: 4px; padding: 4px 6px; cursor: help; }
+  a { color: #1a73e8; }
+  .note { background: white; border-left: 4px solid #1a73e8; padding: 12px 16px; }
+  footer { color: #5f6368; font-size: 13px; padding: 24px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MSP Stack Vulnerability Radar</h1>
+  <p>Exploited vulnerabilities in the tools MSPs run: remote management, firewalls, VPNs and backup. Updated 08 Dec 2026, 21:40 UTC.</p>
+</header>
+<main>
+  <div class="cards">
+    <div class="card"><div class="num">246</div>exploited vulnerabilities tracked</div>
+    <div class="card"><div class="num">8</div>added in the last 30 days</div>
+    <div class="card"><div class="num">4</div>flagged by EU sources only</div>
+  </div>
+  <h2>By category</h2>
+  <div class="cards"><div class="card"><div class="num">16</div>Backup</div><div class="card"><div class="num">129</div>Firewalls</div><div class="card"><div class="num">33</div>Remote management</div><div class="card"><div class="num">68</div>VPNs</div></div>
+
+  <h2>Top 25 by risk score</h2>
+  <p>Hover over a score to see how it was calculated.</p>
+  <table><tr><th>Score</th><th>ID</th><th>Product</th><th>Category</th><th>Added</th><th>Source</th></tr><tr>
+  <td><span class="score" style="background:#d93025" title="EPSS 33 + recency 30 + category 15 + ransomware 0 + EU-only 10">88</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342">CVE-2022-0342</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-15502">EUVD-2022-15502</a></td>
+  <td><strong>Zyxel</strong><br>VPN series Firmware</td>
+  <td>Firewalls</td>
+  <td>2026-11-23</td>
+  <td>EU only</td>
+</tr><tr>
+  <td><span class="score" style="background:#d93025" title="EPSS 27 + recency 30 + category 15 + ransomware 0 + EU-only 0">72</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-116606">CVE-2026-116606</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-115149">EUVD-2026-115149</a></td>
+  <td><strong>Barracuda Networks</strong><br>Barracuda Email Security Gateway (ESG)</td>
+  <td>Firewalls</td>
+  <td>2026-11-10</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 34 + recency 10 + category 15 + ransomware 10 + EU-only 0">69</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0257">CVE-2026-0257</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-30104">EUVD-2026-30104</a></td>
+  <td><strong>Palo Alto Networks</strong><br>PAN-OS</td>
+  <td>Firewalls</td>
+  <td>2026-05-29</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 23 + recency 30 + category 15 + ransomware 0 + EU-only 0">68</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-111560">CVE-2026-111560</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-115148">EUVD-2026-115148</a></td>
+  <td><strong>Barracuda Networks</strong><br>Multiple Products</td>
+  <td>Firewalls</td>
+  <td>2026-11-10</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 33 + recency 10 + category 15 + ransomware 10 + EU-only 0">68</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-1708">CVE-2024-1708</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-17442">EUVD-2024-17442</a></td>
+  <td><strong>ConnectWise</strong><br>ScreenConnect</td>
+  <td>Remote management</td>
+  <td>2026-04-28</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 33 + recency 10 + category 15 + ransomware 10 + EU-only 0">68</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20131">CVE-2026-20131</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-9444">EUVD-2026-9444</a></td>
+  <td><strong>Cisco</strong><br>Secure Firewall Management Center (FMC)</td>
+  <td>Firewalls</td>
+  <td>2026-03-19</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 33 + recency 10 + category 15 + ransomware 10 + EU-only 0">68</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-26399">CVE-2025-26399</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-30842">EUVD-2025-30842</a></td>
+  <td><strong>SolarWinds</strong><br>Web Help Desk</td>
+  <td>Remote management</td>
+  <td>2026-03-09</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 33 + recency 10 + category 15 + ransomware 10 + EU-only 0">68</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-1731">CVE-2026-1731</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-5559">EUVD-2026-5559</a></td>
+  <td><strong>BeyondTrust</strong><br>Remote Support (RS) and Privileged Remote Access (PRA)</td>
+  <td>Remote management</td>
+  <td>2026-02-13</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 32 + recency 20 + category 15 + ransomware 0 + EU-only 0">67</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93616">CVE-2026-93616</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-84375">EUVD-2026-84375</a></td>
+  <td><strong>Check Point</strong><br>Multiple Products</td>
+  <td>Firewalls</td>
+  <td>2026-09-22</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 32 + recency 10 + category 15 + ransomware 10 + EU-only 0">67</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-15409">CVE-2026-15409</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-44404">EUVD-2026-44404</a></td>
+  <td><strong>SonicWall</strong><br>SMA1000 Appliances</td>
+  <td>Firewalls</td>
+  <td>2026-07-14</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 31 + recency 20 + category 15 + ransomware 0 + EU-only 0">66</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-20079">CVE-2026-20079</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-9438">EUVD-2026-9438</a></td>
+  <td><strong>Cisco</strong><br>Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management</td>
+  <td>Firewalls</td>
+  <td>2026-09-09</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 30 + recency 10 + category 15 + ransomware 10 + EU-only 0">65</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-50751">CVE-2026-50751</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-35047">EUVD-2026-35047</a></td>
+  <td><strong>Check Point</strong><br>Security Gateway</td>
+  <td>Firewalls</td>
+  <td>2026-06-08</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 29 + recency 10 + category 15 + ransomware 10 + EU-only 0">64</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-15410">CVE-2026-15410</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-44410">EUVD-2026-44410</a></td>
+  <td><strong>SonicWall</strong><br>SMA1000 Appliances</td>
+  <td>Firewalls</td>
+  <td>2026-07-14</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 33 + recency 20 + category 10 + ransomware 0 + EU-only 0">63</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-104935">CVE-2026-104935</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-98816">EUVD-2026-98816</a></td>
+  <td><strong>Ivanti</strong><br>Connect Secure</td>
+  <td>VPNs</td>
+  <td>2026-10-13</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-0012">CVE-2024-0012</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-15815">EUVD-2024-15815</a></td>
+  <td><strong>Palo Alto Networks</strong><br>PAN-OS</td>
+  <td>Firewalls</td>
+  <td>2024-11-18</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-24919">CVE-2024-24919</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-22282">EUVD-2024-22282</a></td>
+  <td><strong>Check Point</strong><br>Quantum Security Gateways</td>
+  <td>Firewalls</td>
+  <td>2024-05-30</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-3400">CVE-2024-3400</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-31989">EUVD-2024-31989</a></td>
+  <td><strong>Palo Alto Networks</strong><br>PAN-OS</td>
+  <td>Firewalls</td>
+  <td>2024-04-12</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-1709">CVE-2024-1709</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-17443">EUVD-2024-17443</a></td>
+  <td><strong>ConnectWise</strong><br>ScreenConnect</td>
+  <td>Remote management</td>
+  <td>2024-02-22</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-40684">CVE-2022-40684</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-43955">EUVD-2022-43955</a></td>
+  <td><strong>Fortinet</strong><br>Multiple Products</td>
+  <td>Firewalls</td>
+  <td>2022-10-11</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-20038">CVE-2021-20038</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-7501">EUVD-2021-7501</a></td>
+  <td><strong>SonicWall</strong><br>SMA 100 Appliances</td>
+  <td>Firewalls</td>
+  <td>2022-01-28</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2018-13379">CVE-2018-13379</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2018-5323">EUVD-2018-5323</a></td>
+  <td><strong>Fortinet</strong><br>FortiOS</td>
+  <td>Firewalls</td>
+  <td>2021-11-03</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 35 + recency 0 + category 15 + ransomware 10 + EU-only 0">60</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2019-7481">CVE-2019-7481</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2019-17023">EUVD-2019-17023</a></td>
+  <td><strong>SonicWall</strong><br>SMA100</td>
+  <td>Firewalls</td>
+  <td>2021-11-03</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 34 + recency 10 + category 15 + ransomware 0 + EU-only 0">59</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-21643">CVE-2026-21643</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-5681">EUVD-2026-5681</a></td>
+  <td><strong>Fortinet</strong><br>FortiClient EMS</td>
+  <td>Firewalls</td>
+  <td>2026-04-13</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 34 + recency 0 + category 15 + ransomware 10 + EU-only 0">59</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-57727">CVE-2024-57727</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-53725">EUVD-2024-53725</a></td>
+  <td><strong>SimpleHelp</strong><br>SimpleHelp</td>
+  <td>Remote management</td>
+  <td>2025-02-13</td>
+  <td>CISA + EU</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 34 + recency 0 + category 15 + ransomware 10 + EU-only 0">59</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2024-55591">CVE-2024-55591</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-52819">EUVD-2024-52819</a></td>
+  <td><strong>Fortinet</strong><br>FortiOS and FortiProxy</td>
+  <td>Firewalls</td>
+  <td>2025-01-14</td>
+  <td>CISA + EU</td>
+</tr></table>
+
+  <h2>Exploited per EU sources, missing from CISA's list</h2>
+  <p class="note">These come from ENISA's European Vulnerability Database (EUVD). A US-only feed would miss them.
+  "Added" here is when EU sources flagged them as exploited, which may be later than the first attacks.</p>
+  <table><tr><th>Score</th><th>ID</th><th>Product</th><th>Category</th><th>Added</th><th>Source</th></tr><tr>
+  <td><span class="score" style="background:#d93025" title="EPSS 33 + recency 30 + category 15 + ransomware 0 + EU-only 10">88</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342">CVE-2022-0342</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-15502">EUVD-2022-15502</a></td>
+  <td><strong>Zyxel</strong><br>VPN series Firmware</td>
+  <td>Firewalls</td>
+  <td>2026-11-23</td>
+  <td>EU only</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 0 + recency 30 + category 15 + ransomware 0 + EU-only 10">55</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073">CVE-2026-58073</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-52758">EUVD-2026-52758</a></td>
+  <td><strong>Veeam</strong><br>Service Provider Console</td>
+  <td>Backup</td>
+  <td>2026-11-23</td>
+  <td>EU only</td>
+</tr><tr>
+  <td><span class="score" style="background:#f29900" title="EPSS 0 + recency 30 + category 15 + ransomware 0 + EU-only 10">55</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58072">CVE-2026-58072</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-52761">EUVD-2026-52761</a></td>
+  <td><strong>Veeam</strong><br>Service Provider Console</td>
+  <td>Backup</td>
+  <td>2026-11-23</td>
+  <td>EU only</td>
+</tr><tr>
+  <td><span class="score" style="background:#5f6368" title="EPSS 10 + recency 10 + category 15 + ransomware 0 + EU-only 10">45</span></td>
+  <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-59719">CVE-2025-59719</a><br><a href="https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-202191">EUVD-2025-202191</a></td>
+  <td><strong>Fortinet</strong><br>FortiWeb</td>
+  <td>Firewalls</td>
+  <td>2026-01-27</td>
+  <td>EU only</td>
+</tr></table>
+
+  <h2>How the score works (0 to 100)</h2>
+  <ul>
+    <li><strong>EPSS, up to 35:</strong> FIRST's estimate of exploitation in the next 30 days.</li>
+    <li><strong>Recency, up to 30:</strong> 30 if added in the last 30 days, 20 within 90 days, 10 within a year.</li>
+    <li><strong>Category, up to 15:</strong> Remote management 15, Backup 15, Firewalls 15, VPNs 10.</li>
+    <li><strong>Ransomware, 10:</strong> CISA reports known use in ransomware campaigns.</li>
+    <li><strong>EU-only, 10:</strong> exploited per EU sources but not on CISA's list.</li>
+  </ul>
+  <p>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>,
+  <a href="https://www.first.org/epss/">FIRST EPSS</a>,
+  <a href="https://euvd.enisa.europa.eu/">ENISA EUVD</a>.</p>
+</main>
+<footer>Personal portfolio project built on public data. Not affiliated with or endorsed by any vendor. Not security advice.</footer>
+</body>
+</html>
