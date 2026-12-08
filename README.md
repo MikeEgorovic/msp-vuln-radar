@@ -84,6 +84,8 @@ python build_dashboard.py
 
 It needs `pip install mcp`. The repository's `.mcp.json` registers it for Claude Code.
 
+I wrote this for the current MCP Python library (version 2). Most online tutorials still use the older version 1 (FastMCP), which no longer works with version 2. If you follow guides elsewhere, that's why their code may fail.
+
 ## Data sources
 
 - [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)

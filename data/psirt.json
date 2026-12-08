@@ -1,0 +1,48 @@
+[
+  {
+    "vendor": "Palo Alto Networks",
+    "category": "Firewalls",
+    "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+    "link": "https://security.paloaltonetworks.com/CVE-2026-114938",
+    "published": "2026-12-01",
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "severity": "Critical",
+    "mentions_exploitation": false,
+    "already_in_kev": false,
+    "early_warning": true
+  },
+  {
+    "vendor": "SonicWall",
+    "category": "Firewalls",
+    "title": "CVE-2026-98432 \u2013 Linux Kernel IPv4 TCP Use-After-Free Vulnerability: Impact on SonicWall Products",
+    "link": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0020",
+    "published": "2026-12-01",
+    "cves": [
+      "CVE-2026-98432"
+    ],
+    "severity": "Unknown",
+    "mentions_exploitation": false,
+    "already_in_kev": false,
+    "early_warning": false
+  },
+  {
+    "vendor": "SonicWall",
+    "category": "Firewalls",
+    "title": "NGINX2ROOT Vulnerability SonicWall Product Impact",
+    "link": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0022",
+    "published": "2026-11-27",
+    "cves": [
+      "CVE-2026-113425",
+      "CVE-2026-121810",
+      "CVE-2026-123007",
+      "CVE-2026-123633",
+      "CVE-2026-123634"
+    ],
+    "severity": "Unknown",
+    "mentions_exploitation": false,
+    "already_in_kev": false,
+    "early_warning": false
+  }
+]
