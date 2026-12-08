@@ -1,0 +1,50 @@
+name: Daily radar update
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day at 06:17 UTC
+  workflow_dispatch:         # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write            # lets the robot save updated files to the repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download CISA KEV
+        run: python fetch_kev.py
+
+      - name: Filter for MSP products
+        run: python filter_kev.py
+
+      - name: Add EPSS scores
+        run: python add_epss.py
+
+      - name: Add EU exploited flag
+        run: python add_euvd.py
+
+      - name: Find EU-only vulnerabilities
+        run: python find_eu_only.py
+
+      - name: Score
+        run: python score.py
+
+      - name: Build dashboard
+        run: python build_dashboard.py
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --staged --quiet || git commit -m "Daily update $(date -u +%Y-%m-%d)"
+          git push
