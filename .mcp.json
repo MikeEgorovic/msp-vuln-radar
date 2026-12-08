@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+      "msp-vuln-radar": {
+        "command": "py",
+        "args": ["mcp_server.py"]
+      }
+    }
+  }
