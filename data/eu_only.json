@@ -1,0 +1,42 @@
+[
+  {
+    "euvd_id": "EUVD-2026-52758",
+    "cveID": "CVE-2026-58073",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "category": "Backup",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM",
+    "epss": 0.32,
+    "description": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials."
+  },
+  {
+    "euvd_id": "EUVD-2026-52761",
+    "cveID": "CVE-2026-58072",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "category": "Backup",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM",
+    "epss": 0.47,
+    "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+  },
+  {
+    "euvd_id": "EUVD-2022-15502",
+    "cveID": "CVE-2022-0342",
+    "vendor": "Zyxel",
+    "product": "VPN series Firmware",
+    "category": "Firewalls",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM",
+    "epss": 94.87,
+    "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device."
+  },
+  {
+    "euvd_id": "EUVD-2025-202191",
+    "cveID": "CVE-2025-59719",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "category": "Firewalls",
+    "eu_exploited_since": "Jan 27, 2026, 12:00:00 AM",
+    "epss": 27.38,
+    "description": "An improper verification of cryptographic signature vulnerability in Fortinet FortiWeb 8.0.0, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9 may allow an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML response message."
+  }
+]
