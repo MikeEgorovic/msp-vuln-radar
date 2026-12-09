@@ -200,26 +200,6 @@
     "score": 67
   },
   {
-    "cveID": "CVE-2026-20079",
-    "euvd_id": "EUVD-2026-9438",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
-    "category": "Firewalls",
-    "added": "2026-09-09",
-    "epss": 0.88658,
-    "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain an authentication Bypass using an alternate path or channel vulnerability that could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 31,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 66
-  },
-  {
     "cveID": "CVE-2026-50751",
     "euvd_id": "EUVD-2026-35047",
     "vendor": "Check Point",
@@ -760,20 +740,20 @@
     "score": 56
   },
   {
-    "cveID": "CVE-2026-19490",
-    "euvd_id": "EUVD-2026-62395",
-    "vendor": "Citrix",
-    "product": "NetScaler",
-    "category": "VPNs",
+    "cveID": "CVE-2026-20079",
+    "euvd_id": "EUVD-2026-9438",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
+    "category": "Firewalls",
     "added": "2026-09-09",
-    "epss": 0.74238,
+    "epss": 0.88658,
     "ransomware": "Unknown",
-    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an authentication-bypass vulnerability involving an alternate path or channel. When the NetScaler appliance is configured as an AAA virtual server or as a Gateway (SSL VPN, ICA Proxy, CVPN, or RDP Proxy), an unauthenticated remote threat actor may be able to bypass authentication.",
+    "description": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain an authentication Bypass using an alternate path or channel vulnerability that could allow an unauthenticated, remote attacker to bypass authentication and execute script files on an affected device to obtain root access to the underlying operating system.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 26,
-      "recency": 20,
-      "category": 10,
+      "epss": 31,
+      "recency": 10,
+      "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -1380,6 +1360,26 @@
     "score": 54
   },
   {
+    "cveID": "CVE-2026-83548",
+    "euvd_id": "EUVD-2026-69704",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "category": "Firewalls",
+    "added": "2026-09-02",
+    "epss": 0.78749,
+    "ransomware": "Unknown",
+    "description": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 28,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 53
+  },
+  {
     "cveID": "CVE-2026-16232",
     "euvd_id": "EUVD-2026-47700",
     "vendor": "Check Point",
@@ -1453,26 +1453,6 @@
     "score_parts": {
       "epss": 17,
       "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 52
-  },
-  {
-    "cveID": "CVE-2026-83548",
-    "euvd_id": "EUVD-2026-69704",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "category": "Firewalls",
-    "added": "2026-09-02",
-    "epss": 0.76468,
-    "ransomware": "Unknown",
-    "description": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 27,
-      "recency": 10,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
@@ -1920,6 +1900,26 @@
     "score": 49
   },
   {
+    "cveID": "CVE-2024-48248",
+    "euvd_id": "EUVD-2024-54120",
+    "vendor": "NAKIVO",
+    "product": "Backup and Replication",
+    "category": "Backup",
+    "added": "2025-03-19",
+    "epss": 0.95789,
+    "ransomware": "Unknown",
+    "description": "NAKIVO Backup and Replication contains an absolute path traversal vulnerability that enables an attacker to read arbitrary files.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 34,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 49
+  },
+  {
     "cveID": "CVE-2024-9463",
     "euvd_id": "EUVD-2024-49955",
     "vendor": "Palo Alto Networks",
@@ -1998,26 +1998,6 @@
       "eu_only": 0
     },
     "score": 49
-  },
-  {
-    "cveID": "CVE-2024-48248",
-    "euvd_id": "EUVD-2024-54120",
-    "vendor": "NAKIVO",
-    "product": "Backup and Replication",
-    "category": "Backup",
-    "added": "2025-03-19",
-    "epss": 0.94356,
-    "ransomware": "Unknown",
-    "description": "NAKIVO Backup and Replication contains an absolute path traversal vulnerability that enables an attacker to read arbitrary files.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 33,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 48
   },
   {
     "cveID": "CVE-2024-28987",
@@ -2118,6 +2098,26 @@
       "eu_only": 0
     },
     "score": 48
+  },
+  {
+    "cveID": "CVE-2026-87887",
+    "euvd_id": "EUVD-2026-143373",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "category": "Backup",
+    "added": "2026-12-03",
+    "epss": 0.04833,
+    "ransomware": "Unknown",
+    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 2,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 47
   },
   {
     "cveID": "CVE-2026-83549",
@@ -2280,26 +2280,6 @@
     "score": 47
   },
   {
-    "cveID": "CVE-2026-87887",
-    "euvd_id": "EUVD-2026-143373",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "category": "Backup",
-    "added": "2026-12-03",
-    "epss": 0.01841,
-    "ransomware": "Unknown",
-    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
     "cveID": "CVE-2026-134624",
     "euvd_id": "EUVD-2026-132805",
     "vendor": "N-able",
@@ -2334,6 +2314,26 @@
       "epss": 1,
       "recency": 30,
       "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 46
+  },
+  {
+    "cveID": "CVE-2026-19490",
+    "euvd_id": "EUVD-2026-62395",
+    "vendor": "Citrix",
+    "product": "NetScaler",
+    "category": "VPNs",
+    "added": "2026-09-09",
+    "epss": 0.74238,
+    "ransomware": "Unknown",
+    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an authentication-bypass vulnerability involving an alternate path or channel. When the NetScaler appliance is configured as an AAA virtual server or as a Gateway (SSL VPN, ICA Proxy, CVPN, or RDP Proxy), an unauthenticated remote threat actor may be able to bypass authentication.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 26,
+      "recency": 10,
+      "category": 10,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -3240,26 +3240,6 @@
     "score": 36
   },
   {
-    "cveID": "CVE-2025-25249",
-    "euvd_id": "EUVD-2026-2223",
-    "vendor": "Fortinet",
-    "product": "Multiple Products",
-    "category": "Firewalls",
-    "added": "2026-09-09",
-    "epss": 0.03742,
-    "ransomware": "Unknown",
-    "description": "Fortinet FortiOS, FortiSwitchManager, and FortiSASE contain a heap-based buffer overflow vulnerability that allows an attacker to execute unauthorized code or commands via specially crafted packets.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 36
-  },
-  {
     "cveID": "CVE-2015-7755",
     "euvd_id": "EUVD-2015-7655",
     "vendor": "Juniper",
@@ -4020,6 +4000,26 @@
     "score": 27
   },
   {
+    "cveID": "CVE-2025-25249",
+    "euvd_id": "EUVD-2026-2223",
+    "vendor": "Fortinet",
+    "product": "Multiple Products",
+    "category": "Firewalls",
+    "added": "2026-09-09",
+    "epss": 0.03742,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiOS, FortiSwitchManager, and FortiSASE contain a heap-based buffer overflow vulnerability that allows an attacker to execute unauthorized code or commands via specially crafted packets.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 26
+  },
+  {
     "cveID": "CVE-2026-20349",
     "euvd_id": "EUVD-2026-56643",
     "vendor": "Cisco",
@@ -4706,7 +4706,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2022-08-22",
-    "epss": 0.0269,
+    "epss": 0.02689,
     "ransomware": "Unknown",
     "description": "A Palo Alto Networks PAN-OS URL filtering policy misconfiguration could allow a network-based attacker to conduct reflected and amplified TCP denial-of-service (RDoS) attacks.",
     "source": "CISA + EU",
