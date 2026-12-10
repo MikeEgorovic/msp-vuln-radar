@@ -186,7 +186,7 @@
     "product": "SMA1000 Appliances",
     "category": "Firewalls",
     "added": "2026-07-14",
-    "epss": 0.91485,
+    "epss": 0.91476,
     "ransomware": "Known",
     "description": "SonicWall SMA1000 Appliances contain a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to potentially cause the appliance to make requests to unintended location.",
     "source": "CISA + EU",
@@ -420,6 +420,26 @@
     "score": 60
   },
   {
+    "cveID": "CVE-2026-88771",
+    "euvd_id": "EUVD-2026-87958",
+    "vendor": "Citrix",
+    "product": "NetScaler",
+    "category": "VPNs",
+    "added": "2026-09-27",
+    "epss": 0.83116,
+    "ransomware": "Unknown",
+    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 29,
+      "recency": 20,
+      "category": 10,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 59
+  },
+  {
     "cveID": "CVE-2026-21643",
     "euvd_id": "EUVD-2026-5681",
     "vendor": "Fortinet",
@@ -540,33 +560,13 @@
     "score": 59
   },
   {
-    "cveID": "CVE-2026-88771",
-    "euvd_id": "EUVD-2026-87958",
-    "vendor": "Citrix",
-    "product": "NetScaler",
-    "category": "VPNs",
-    "added": "2026-09-27",
-    "epss": 0.79097,
-    "ransomware": "Unknown",
-    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 28,
-      "recency": 20,
-      "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 58
-  },
-  {
     "cveID": "CVE-2026-39808",
     "euvd_id": "EUVD-2026-22338",
     "vendor": "Fortinet",
     "product": "FortiSandbox",
     "category": "Firewalls",
     "added": "2026-07-16",
-    "epss": 0.93575,
+    "epss": 0.93725,
     "ransomware": "Unknown",
     "description": "Fortinet FortiSandbox contains an OS command injection vulnerability that could allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP requests.",
     "source": "CISA + EU",
@@ -1766,7 +1766,7 @@
     "product": "Firewall",
     "category": "Firewalls",
     "added": "2022-09-23",
-    "epss": 0.98905,
+    "epss": 0.98767,
     "ransomware": "Unknown",
     "description": "A code injection vulnerability in the User Portal and Webadmin of Sophos Firewall allows for remote code execution.",
     "source": "CISA + EU",
@@ -2438,6 +2438,46 @@
       "eu_only": 0
     },
     "score": 46
+  },
+  {
+    "cveID": "CVE-2026-147577",
+    "euvd_id": "EUVD-2026-152089",
+    "vendor": "Fortinet",
+    "product": "FortiAnalyzer and FortiManager",
+    "category": "Firewalls",
+    "added": "2026-12-10",
+    "epss": 0.00991,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
+  },
+  {
+    "cveID": "CVE-2026-0342",
+    "euvd_id": "EUVD-2026-152142",
+    "vendor": "Palo Alto Networks",
+    "product": "PAN-OS",
+    "category": "Firewalls",
+    "added": "2026-12-10",
+    "epss": 0.00426,
+    "ransomware": "Unknown",
+    "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
   },
   {
     "cveID": "CVE-2025-14733",
@@ -3346,7 +3386,7 @@
     "product": "Multiple Products",
     "category": "Firewalls",
     "added": "2026-10-16",
-    "epss": 0.01305,
+    "epss": 0.01365,
     "ransomware": "Unknown",
     "description": "FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager contain a path traversal vulnerability that may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI commands.",
     "source": "CISA + EU",
@@ -4866,18 +4906,18 @@
     "product": "Application Delivery Controller (ADC) and Gateway",
     "category": "VPNs",
     "added": "2022-12-13",
-    "epss": 0.06632,
+    "epss": 0.08347,
     "ransomware": "Unknown",
     "description": "Citrix Application Delivery Controller (ADC) and Gateway, when configured with SAML SP or IdP configuration, contain an authentication bypass vulnerability that allows an attacker to execute code as administrator.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 2,
+      "epss": 3,
       "recency": 0,
       "category": 10,
       "ransomware": 0,
       "eu_only": 0
     },
-    "score": 12
+    "score": 13
   },
   {
     "cveID": "CVE-2024-8068",
