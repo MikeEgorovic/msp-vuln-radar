@@ -2626,7 +2626,7 @@
     "product": "Junos OS",
     "category": "Firewalls",
     "added": "2023-11-13",
-    "epss": 0.83455,
+    "epss": 0.83146,
     "ransomware": "Unknown",
     "description": "Juniper Junos OS on EX Series contains a missing authentication for critical function vulnerability that allows an unauthenticated, network-based attacker to cause limited impact to the file system integrity. With a specific request to installAppPackage.php that doesn't require authentication, an attacker is able to upload arbitrary files via J-Web, leading to a loss of integrity for a certain part of the file system, which may allow chaining to other vulnerabilities.",
     "source": "CISA + EU",
