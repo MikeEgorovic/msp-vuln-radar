@@ -86,7 +86,7 @@
     "product": "Web Help Desk",
     "category": "Remote management",
     "added": "2026-03-09",
-    "epss": 0.95456,
+    "epss": 0.9564,
     "ransomware": "Known",
     "description": "SolarWinds Web Help Desk contain a deserialization of untrusted data vulnerability in AjaxProxy that could allow an attacker to run commands on the host machine.",
     "source": "CISA + EU",
@@ -306,7 +306,7 @@
     "product": "ScreenConnect",
     "category": "Remote management",
     "added": "2024-02-22",
-    "epss": 0.9997,
+    "epss": 0.99965,
     "ransomware": "Known",
     "description": "ConnectWise ScreenConnect contains an authentication bypass vulnerability that allows an attacker with network access to the management interface to create a new, administrator-level account on affected devices.",
     "source": "CISA + EU",
@@ -2300,26 +2300,6 @@
     "score": 46
   },
   {
-    "cveID": "CVE-2026-123039",
-    "euvd_id": "EUVD-2026-124481",
-    "vendor": "Check Point",
-    "product": "Multiple Products",
-    "category": "Firewalls",
-    "added": "2026-11-13",
-    "epss": 0.03269,
-    "ransomware": "Unknown",
-    "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
     "cveID": "CVE-2026-19490",
     "euvd_id": "EUVD-2026-62395",
     "vendor": "Citrix",
@@ -3240,6 +3220,26 @@
     "score": 37
   },
   {
+    "cveID": "CVE-2026-123039",
+    "euvd_id": "EUVD-2026-124481",
+    "vendor": "Check Point",
+    "product": "Multiple Products",
+    "category": "Firewalls",
+    "added": "2026-11-13",
+    "epss": 0.03269,
+    "ransomware": "Unknown",
+    "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 20,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 36
+  },
+  {
     "cveID": "CVE-2026-0322",
     "euvd_id": "EUVD-2026-101495",
     "vendor": "Palo Alto Networks",
@@ -3295,26 +3295,6 @@
       "recency": 0,
       "category": 15,
       "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 36
-  },
-  {
-    "cveID": "CVE-2021-20028",
-    "euvd_id": "EUVD-2021-7491",
-    "vendor": "SonicWall",
-    "product": "Secure Remote Access (SRA)",
-    "category": "Firewalls",
-    "added": "2022-03-28",
-    "epss": 0.30084,
-    "ransomware": "Known",
-    "description": "SonicWall Secure Remote Access (SRA) products contain an improper neutralization of a SQL Command leading to SQL injection.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 11,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 10,
       "eu_only": 0
     },
     "score": 36
@@ -3429,6 +3409,26 @@
     "epss": 0.29551,
     "ransomware": "Known",
     "description": "Kaseya VSA RMM allows unprivileged remote attackers to execute PowerShell payloads on all managed devices.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 10,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 35
+  },
+  {
+    "cveID": "CVE-2021-20028",
+    "euvd_id": "EUVD-2021-7491",
+    "vendor": "SonicWall",
+    "product": "Secure Remote Access (SRA)",
+    "category": "Firewalls",
+    "added": "2022-03-28",
+    "epss": 0.28593,
+    "ransomware": "Known",
+    "description": "SonicWall Secure Remote Access (SRA) products contain an improper neutralization of a SQL Command leading to SQL injection.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 10,
@@ -4006,7 +4006,7 @@
     "product": "Multiple Products",
     "category": "Firewalls",
     "added": "2026-09-09",
-    "epss": 0.03742,
+    "epss": 0.04021,
     "ransomware": "Unknown",
     "description": "Fortinet FortiOS, FortiSwitchManager, and FortiSASE contain a heap-based buffer overflow vulnerability that allows an attacker to execute unauthorized code or commands via specially crafted packets.",
     "source": "CISA + EU",
