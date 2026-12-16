@@ -1560,6 +1560,26 @@
     "score": 50
   },
   {
+    "cveID": "CVE-2026-20316",
+    "euvd_id": "EUVD-2026-50404",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Management Center (FMC)",
+    "category": "Firewalls",
+    "added": "2026-07-29",
+    "epss": 0.4253,
+    "ransomware": "Known",
+    "description": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the impacted systems.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 15,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 50
+  },
+  {
     "cveID": "CVE-2026-3055",
     "euvd_id": "EUVD-2026-14546",
     "vendor": "Citrix",
@@ -2100,6 +2120,26 @@
     "score": 48
   },
   {
+    "cveID": "CVE-2026-0342",
+    "euvd_id": "EUVD-2026-152142",
+    "vendor": "Palo Alto Networks",
+    "product": "PAN-OS",
+    "category": "Firewalls",
+    "added": "2026-12-10",
+    "epss": 0.04324,
+    "ransomware": "Unknown",
+    "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 2,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 47
+  },
+  {
     "cveID": "CVE-2026-87887",
     "euvd_id": "EUVD-2026-143373",
     "vendor": "Acronis",
@@ -2135,26 +2175,6 @@
       "recency": 10,
       "category": 15,
       "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 47
-  },
-  {
-    "cveID": "CVE-2026-20316",
-    "euvd_id": "EUVD-2026-50404",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Management Center (FMC)",
-    "category": "Firewalls",
-    "added": "2026-07-29",
-    "epss": 0.35096,
-    "ransomware": "Known",
-    "description": "Cisco Secure Firewall Management Center (FMC) formerly known as Firepower Management Center contains a use of hard-coded password vulnerability that could allow an unauthenticated, remote attacker to log in to an affected device using a low-privileged account to access sensitive data within the impacted systems.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 12,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 10,
       "eu_only": 0
     },
     "score": 47
@@ -2300,26 +2320,6 @@
     "score": 46
   },
   {
-    "cveID": "CVE-2026-0342",
-    "euvd_id": "EUVD-2026-152142",
-    "vendor": "Palo Alto Networks",
-    "product": "PAN-OS",
-    "category": "Firewalls",
-    "added": "2026-12-10",
-    "epss": 0.01611,
-    "ransomware": "Unknown",
-    "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
     "cveID": "CVE-2026-134624",
     "euvd_id": "EUVD-2026-132805",
     "vendor": "N-able",
@@ -2354,26 +2354,6 @@
       "epss": 26,
       "recency": 10,
       "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
-    "cveID": "CVE-2025-20362",
-    "euvd_id": "EUVD-2025-31139",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-    "category": "Firewalls",
-    "added": "2025-09-25",
-    "epss": 0.87906,
-    "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a missing authorization vulnerability. This vulnerability could be chained with CVE-2025-20333.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 31,
-      "recency": 0,
-      "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -2475,6 +2455,26 @@
       "recency": 10,
       "category": 15,
       "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 45
+  },
+  {
+    "cveID": "CVE-2025-20362",
+    "euvd_id": "EUVD-2025-31139",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+    "category": "Firewalls",
+    "added": "2025-09-25",
+    "epss": 0.86863,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a missing authorization vulnerability. This vulnerability could be chained with CVE-2025-20333.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 30,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
       "eu_only": 0
     },
     "score": 45
@@ -2840,26 +2840,6 @@
     "score": 42
   },
   {
-    "cveID": "CVE-2025-20333",
-    "euvd_id": "EUVD-2025-31140",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-    "category": "Firewalls",
-    "added": "2025-09-25",
-    "epss": 0.7383,
-    "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 26,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 41
-  },
-  {
     "cveID": "CVE-2025-4428",
     "euvd_id": "EUVD-2025-14387",
     "vendor": "Ivanti",
@@ -2993,6 +2973,26 @@
     "score_parts": {
       "epss": 15,
       "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 40
+  },
+  {
+    "cveID": "CVE-2025-20333",
+    "euvd_id": "EUVD-2025-31140",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+    "category": "Firewalls",
+    "added": "2025-09-25",
+    "epss": 0.72116,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 25,
+      "recency": 0,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
