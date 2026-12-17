@@ -3,21 +3,21 @@
     "cveID": "CVE-2022-0342",
     "euvd_id": "EUVD-2022-15502",
     "vendor": "Zyxel",
-    "product": "VPN series Firmware",
+    "product": "Multiple Firewalls",
     "category": "Firewalls",
-    "added": "2026-11-23",
-    "epss": 0.9487000000000001,
+    "added": "2026-12-16",
+    "epss": 0.94874,
     "ransomware": "Unknown",
-    "description": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
-    "source": "EU only",
+    "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "source": "CISA + EU",
     "score_parts": {
       "epss": 33,
       "recency": 30,
       "category": 15,
       "ransomware": 0,
-      "eu_only": 10
+      "eu_only": 0
     },
-    "score": 88
+    "score": 78
   },
   {
     "cveID": "CVE-2026-0257",
@@ -1260,46 +1260,6 @@
     "score": 55
   },
   {
-    "cveID": "CVE-2026-58073",
-    "euvd_id": "EUVD-2026-52758",
-    "vendor": "Veeam",
-    "product": "Service Provider Console",
-    "category": "Backup",
-    "added": "2026-11-23",
-    "epss": 0.0032,
-    "ransomware": "Unknown",
-    "description": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
-    "source": "EU only",
-    "score_parts": {
-      "epss": 0,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 10
-    },
-    "score": 55
-  },
-  {
-    "cveID": "CVE-2026-58072",
-    "euvd_id": "EUVD-2026-52761",
-    "vendor": "Veeam",
-    "product": "Service Provider Console",
-    "category": "Backup",
-    "added": "2026-11-23",
-    "epss": 0.004699999999999999,
-    "ransomware": "Unknown",
-    "description": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
-    "source": "EU only",
-    "score_parts": {
-      "epss": 0,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 10
-    },
-    "score": 55
-  },
-  {
     "cveID": "CVE-2025-40551",
     "euvd_id": "EUVD-2025-206426",
     "vendor": "SolarWinds",
@@ -1594,26 +1554,6 @@
       "epss": 30,
       "recency": 10,
       "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 50
-  },
-  {
-    "cveID": "CVE-2025-59718",
-    "euvd_id": "EUVD-2025-202198",
-    "vendor": "Fortinet",
-    "product": "Multiple Products",
-    "category": "Firewalls",
-    "added": "2025-12-16",
-    "epss": 0.7007,
-    "ransomware": "Unknown",
-    "description": "Fortinet FortiOS, FortiSwitchMaster, FortiProxy, and FortiWeb contain an improper verification of cryptographic signature vulnerability that may allow an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML message. Please be aware that CVE-2025-59719 pertains to the same problem and is mentioned in the same vendor advisory. Ensure to apply all patches mentioned in the advisory.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 25,
-      "recency": 10,
-      "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -2300,6 +2240,26 @@
     "score": 47
   },
   {
+    "cveID": "CVE-2026-142383",
+    "euvd_id": "EUVD-2026-152097",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": 0.02469,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 46
+  },
+  {
     "cveID": "CVE-2026-147577",
     "euvd_id": "EUVD-2026-152089",
     "vendor": "Fortinet",
@@ -2438,6 +2398,66 @@
       "eu_only": 0
     },
     "score": 46
+  },
+  {
+    "cveID": "CVE-2026-58072",
+    "euvd_id": "EUVD-2026-52761",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "category": "Backup",
+    "added": "2026-12-16",
+    "epss": 0.00474,
+    "ransomware": "Unknown",
+    "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
+  },
+  {
+    "cveID": "CVE-2026-58073",
+    "euvd_id": "EUVD-2026-52758",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "category": "Backup",
+    "added": "2026-12-16",
+    "epss": 0.00317,
+    "ransomware": "Unknown",
+    "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
+  },
+  {
+    "cveID": "CVE-2026-131524",
+    "euvd_id": "EUVD-2026-158613",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": null,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
   },
   {
     "cveID": "CVE-2025-14733",
@@ -2973,6 +2993,26 @@
     "score_parts": {
       "epss": 15,
       "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 40
+  },
+  {
+    "cveID": "CVE-2025-59718",
+    "euvd_id": "EUVD-2025-202198",
+    "vendor": "Fortinet",
+    "product": "Multiple Products",
+    "category": "Firewalls",
+    "added": "2025-12-16",
+    "epss": 0.7007,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiOS, FortiSwitchMaster, FortiProxy, and FortiWeb contain an improper verification of cryptographic signature vulnerability that may allow an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML message. Please be aware that CVE-2025-59719 pertains to the same problem and is mentioned in the same vendor advisory. Ensure to apply all patches mentioned in the advisory.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 25,
+      "recency": 0,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0

@@ -1,5 +1,115 @@
 [
   {
+    "cveID": "CVE-2026-58072",
+    "vendorProject": "Veeam",
+    "product": "Service Provider Console",
+    "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "dateAdded": "2026-12-16",
+    "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-19",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+    "cwes": [
+      "CWE-22"
+    ],
+    "category": "Backup",
+    "epss": 0.00474,
+    "epss_percentile": 0.42537,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2026-52761",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+  },
+  {
+    "cveID": "CVE-2026-58073",
+    "vendorProject": "Veeam",
+    "product": "Service Provider Console",
+    "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "dateAdded": "2026-12-16",
+    "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-19",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+    "cwes": [
+      "CWE-288"
+    ],
+    "category": "Backup",
+    "epss": 0.00317,
+    "epss_percentile": 0.26279,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2026-52758",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+  },
+  {
+    "cveID": "CVE-2022-0342",
+    "vendorProject": "Zyxel",
+    "product": "Multiple Firewalls",
+    "vulnerabilityName": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "dateAdded": "2026-12-16",
+    "shortDescription": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-19",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+    "cwes": [
+      "CWE-287"
+    ],
+    "category": "Firewalls",
+    "epss": 0.94874,
+    "epss_percentile": 0.99861,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2022-15502",
+    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+  },
+  {
+    "cveID": "CVE-2026-142383",
+    "vendorProject": "Fortinet",
+    "product": "FortiWeb",
+    "vulnerabilityName": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "dateAdded": "2026-12-16",
+    "shortDescription": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-19",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://www.fortiguard.com/psirt/FG-IR-26-280 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+    "cwes": [
+      "CWE-22"
+    ],
+    "category": "Firewalls",
+    "epss": 0.02469,
+    "epss_percentile": 0.85287,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2026-152097",
+    "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
+  },
+  {
+    "cveID": "CVE-2026-131524",
+    "vendorProject": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "dateAdded": "2026-12-16",
+    "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-19",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+    "cwes": [
+      "CWE-122"
+    ],
+    "category": "Firewalls",
+    "epss": null,
+    "epss_percentile": null,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2026-158613",
+    "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
+  },
+  {
     "cveID": "CVE-2026-147577",
     "vendorProject": "Fortinet",
     "product": "FortiAnalyzer and FortiManager",
