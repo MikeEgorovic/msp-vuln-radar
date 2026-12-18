@@ -1,5 +1,25 @@
 [
   {
+    "cveID": "CVE-2026-151754",
+    "vendorProject": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-17",
+    "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-20",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+    "cwes": [
+      "CWE-78",
+      "CWE-306"
+    ],
+    "category": "Firewalls",
+    "epss": 0.01145,
+    "epss_percentile": 0.68357
+  },
+  {
     "cveID": "CVE-2026-58072",
     "vendorProject": "Veeam",
     "product": "Service Provider Console",
@@ -15,8 +35,8 @@
       "CWE-22"
     ],
     "category": "Backup",
-    "epss": 0.00474,
-    "epss_percentile": 0.42537
+    "epss": 0.01285,
+    "epss_percentile": 0.7163
   },
   {
     "cveID": "CVE-2026-58073",
@@ -34,8 +54,8 @@
       "CWE-288"
     ],
     "category": "Backup",
-    "epss": 0.00317,
-    "epss_percentile": 0.26279
+    "epss": 0.01531,
+    "epss_percentile": 0.76098
   },
   {
     "cveID": "CVE-2022-0342",
@@ -53,8 +73,8 @@
       "CWE-287"
     ],
     "category": "Firewalls",
-    "epss": 0.94874,
-    "epss_percentile": 0.99861
+    "epss": 0.99931,
+    "epss_percentile": 0.9997
   },
   {
     "cveID": "CVE-2026-142383",
@@ -72,8 +92,8 @@
       "CWE-22"
     ],
     "category": "Firewalls",
-    "epss": 0.02469,
-    "epss_percentile": 0.85287
+    "epss": 0.04795,
+    "epss_percentile": 0.92347
   },
   {
     "cveID": "CVE-2026-131524",
@@ -91,8 +111,8 @@
       "CWE-122"
     ],
     "category": "Firewalls",
-    "epss": null,
-    "epss_percentile": null
+    "epss": 0.09441,
+    "epss_percentile": 0.95638
   },
   {
     "cveID": "CVE-2026-147577",
@@ -111,7 +131,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04002,
-    "epss_percentile": 0.91012
+    "epss_percentile": 0.91034
   },
   {
     "cveID": "CVE-2026-0342",
@@ -130,7 +150,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04324,
-    "epss_percentile": 0.91605
+    "epss_percentile": 0.91624
   },
   {
     "cveID": "CVE-2026-87887",
@@ -148,8 +168,8 @@
       "CWE-863"
     ],
     "category": "Backup",
-    "epss": 0.04833,
-    "epss_percentile": 0.92383
+    "epss": 0.04853,
+    "epss_percentile": 0.92428
   },
   {
     "cveID": "CVE-2026-134624",
@@ -168,7 +188,7 @@
     ],
     "category": "Remote management",
     "epss": 0.0186,
-    "epss_percentile": 0.80292
+    "epss_percentile": 0.80335
   },
   {
     "cveID": "CVE-2026-123039",
@@ -188,7 +208,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.03269,
-    "epss_percentile": 0.88996
+    "epss_percentile": 0.8902
   },
   {
     "cveID": "CVE-2026-111560",
@@ -226,7 +246,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.77091,
-    "epss_percentile": 0.99564
+    "epss_percentile": 0.99565
   },
   {
     "cveID": "CVE-2026-19868",
@@ -245,7 +265,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0804,
-    "epss_percentile": 0.95021
+    "epss_percentile": 0.95031
   },
   {
     "cveID": "CVE-2026-118527",
@@ -264,7 +284,7 @@
     ],
     "category": "VPNs",
     "epss": 0.07772,
-    "epss_percentile": 0.94891
+    "epss_percentile": 0.94902
   },
   {
     "cveID": "CVE-2026-111357",
@@ -285,7 +305,7 @@
     ],
     "category": "VPNs",
     "epss": 0.00997,
-    "epss_percentile": 0.64346
+    "epss_percentile": 0.64408
   },
   {
     "cveID": "CVE-2026-76418",
@@ -304,7 +324,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.08981,
-    "epss_percentile": 0.95476
+    "epss_percentile": 0.95484
   },
   {
     "cveID": "CVE-2026-102764",
@@ -323,7 +343,7 @@
     ],
     "category": "Remote management",
     "epss": 0.60662,
-    "epss_percentile": 0.99183
+    "epss_percentile": 0.99184
   },
   {
     "cveID": "CVE-2025-61624",
@@ -342,7 +362,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.01365,
-    "epss_percentile": 0.73206
+    "epss_percentile": 0.73261
   },
   {
     "cveID": "CVE-2026-0322",
@@ -361,7 +381,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02365,
-    "epss_percentile": 0.84614
+    "epss_percentile": 0.84647
   },
   {
     "cveID": "CVE-2026-104935",
@@ -399,7 +419,7 @@
     ],
     "category": "VPNs",
     "epss": 0.11406,
-    "epss_percentile": 0.96186
+    "epss_percentile": 0.96195
   },
   {
     "cveID": "CVE-2026-104286",
@@ -419,7 +439,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.48443,
-    "epss_percentile": 0.98917
+    "epss_percentile": 0.9892
   },
   {
     "cveID": "CVE-2026-88772",
@@ -438,7 +458,7 @@
     ],
     "category": "VPNs",
     "epss": 0.76566,
-    "epss_percentile": 0.99553
+    "epss_percentile": 0.99554
   },
   {
     "cveID": "CVE-2026-88771",
@@ -495,7 +515,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43286,
-    "epss_percentile": 0.98782
+    "epss_percentile": 0.98784
   },
   {
     "cveID": "CVE-2026-7273",
@@ -514,7 +534,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0148,
-    "epss_percentile": 0.75225
+    "epss_percentile": 0.75274
   },
   {
     "cveID": "CVE-2026-87886",
@@ -533,7 +553,7 @@
     ],
     "category": "Backup",
     "epss": 0.00295,
-    "epss_percentile": 0.23421
+    "epss_percentile": 0.23391
   },
   {
     "cveID": "CVE-2026-84869",
@@ -553,7 +573,7 @@
     ],
     "category": "Remote management",
     "epss": 0.01317,
-    "epss_percentile": 0.72218
+    "epss_percentile": 0.72274
   },
   {
     "cveID": "CVE-2026-19490",
@@ -572,7 +592,7 @@
     ],
     "category": "VPNs",
     "epss": 0.74238,
-    "epss_percentile": 0.99501
+    "epss_percentile": 0.99502
   },
   {
     "cveID": "CVE-2025-25249",
@@ -592,7 +612,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04021,
-    "epss_percentile": 0.9105
+    "epss_percentile": 0.91071
   },
   {
     "cveID": "CVE-2026-20079",
@@ -611,7 +631,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.88658,
-    "epss_percentile": 0.99778
+    "epss_percentile": 0.99779
   },
   {
     "cveID": "CVE-2026-86218",
@@ -630,7 +650,7 @@
     ],
     "category": "Remote management",
     "epss": 0.15385,
-    "epss_percentile": 0.96936
+    "epss_percentile": 0.96942
   },
   {
     "cveID": "CVE-2026-83548",
@@ -669,7 +689,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.63099,
-    "epss_percentile": 0.99235
+    "epss_percentile": 0.99236
   },
   {
     "cveID": "CVE-2026-8452",
@@ -688,7 +708,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03579,
-    "epss_percentile": 0.89946
+    "epss_percentile": 0.89969
   },
   {
     "cveID": "CVE-2026-20349",
@@ -707,7 +727,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02177,
-    "epss_percentile": 0.83246
+    "epss_percentile": 0.83282
   },
   {
     "cveID": "CVE-2026-18556",
@@ -726,7 +746,7 @@
     ],
     "category": "Remote management",
     "epss": 0.43884,
-    "epss_percentile": 0.98803
+    "epss_percentile": 0.98805
   },
   {
     "cveID": "CVE-2026-18577",
@@ -745,7 +765,7 @@
     ],
     "category": "Remote management",
     "epss": 0.48385,
-    "epss_percentile": 0.98917
+    "epss_percentile": 0.98919
   },
   {
     "cveID": "CVE-2026-20316",
@@ -764,7 +784,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.4253,
-    "epss_percentile": 0.98762
+    "epss_percentile": 0.98765
   },
   {
     "cveID": "CVE-2025-68686",
@@ -783,7 +803,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29499,
-    "epss_percentile": 0.9826
+    "epss_percentile": 0.98263
   },
   {
     "cveID": "CVE-2026-16232",
@@ -802,7 +822,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.79685,
-    "epss_percentile": 0.99617
+    "epss_percentile": 0.99618
   },
   {
     "cveID": "CVE-2026-25089",
@@ -821,7 +841,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.7667,
-    "epss_percentile": 0.99556
+    "epss_percentile": 0.99557
   },
   {
     "cveID": "CVE-2026-39808",
@@ -859,7 +879,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.91476,
-    "epss_percentile": 0.99815
+    "epss_percentile": 0.99816
   },
   {
     "cveID": "CVE-2026-15410",
@@ -992,7 +1012,7 @@
     ],
     "category": "VPNs",
     "epss": 0.34963,
-    "epss_percentile": 0.98503
+    "epss_percentile": 0.98506
   },
   {
     "cveID": "CVE-2026-0300",
@@ -1011,7 +1031,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43259,
-    "epss_percentile": 0.98781
+    "epss_percentile": 0.98783
   },
   {
     "cveID": "CVE-2024-1708",
@@ -1087,7 +1107,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.97735,
-    "epss_percentile": 0.99905
+    "epss_percentile": 0.99904
   },
   {
     "cveID": "CVE-2026-1340",
@@ -1144,7 +1164,7 @@
     ],
     "category": "VPNs",
     "epss": 0.87002,
-    "epss_percentile": 0.99751
+    "epss_percentile": 0.99752
   },
   {
     "cveID": "CVE-2026-20131",
@@ -1163,7 +1183,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.94544,
-    "epss_percentile": 0.99856
+    "epss_percentile": 0.99857
   },
   {
     "cveID": "CVE-2025-26399",
@@ -1258,7 +1278,7 @@
     ],
     "category": "Remote management",
     "epss": 0.84181,
-    "epss_percentile": 0.997
+    "epss_percentile": 0.99701
   },
   {
     "cveID": "CVE-2026-1281",
@@ -1277,7 +1297,7 @@
     ],
     "category": "VPNs",
     "epss": 0.98688,
-    "epss_percentile": 0.99925
+    "epss_percentile": 0.99924
   },
   {
     "cveID": "CVE-2026-24858",
@@ -1315,7 +1335,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29517,
-    "epss_percentile": 0.9826
+    "epss_percentile": 0.98264
   },
   {
     "cveID": "CVE-2025-40602",
@@ -1335,7 +1355,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02766,
-    "epss_percentile": 0.86997
+    "epss_percentile": 0.87026
   },
   {
     "cveID": "CVE-2025-59718",
@@ -1354,7 +1374,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.7007,
-    "epss_percentile": 0.994
+    "epss_percentile": 0.99401
   },
   {
     "cveID": "CVE-2025-58034",
@@ -1373,7 +1393,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.62453,
-    "epss_percentile": 0.99219
+    "epss_percentile": 0.9922
   },
   {
     "cveID": "CVE-2025-64446",
@@ -1430,7 +1450,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.614,
-    "epss_percentile": 0.99198
+    "epss_percentile": 0.99199
   },
   {
     "cveID": "CVE-2025-20362",
@@ -1468,7 +1488,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.72116,
-    "epss_percentile": 0.99451
+    "epss_percentile": 0.99452
   },
   {
     "cveID": "CVE-2025-7775",
@@ -1487,7 +1507,7 @@
     ],
     "category": "VPNs",
     "epss": 0.24346,
-    "epss_percentile": 0.97955
+    "epss_percentile": 0.9796
   },
   {
     "cveID": "CVE-2024-8068",
@@ -1506,7 +1526,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03481,
-    "epss_percentile": 0.89663
+    "epss_percentile": 0.89687
   },
   {
     "cveID": "CVE-2024-8069",
@@ -1525,7 +1545,7 @@
     ],
     "category": "VPNs",
     "epss": 0.36308,
-    "epss_percentile": 0.98553
+    "epss_percentile": 0.98556
   },
   {
     "cveID": "CVE-2025-8876",
@@ -1542,7 +1562,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.04006,
-    "epss_percentile": 0.9102
+    "epss_percentile": 0.91041
   },
   {
     "cveID": "CVE-2025-8875",
@@ -1559,7 +1579,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.0235,
-    "epss_percentile": 0.84508
+    "epss_percentile": 0.84541
   },
   {
     "cveID": "CVE-2025-25257",
@@ -1616,7 +1636,7 @@
     ],
     "category": "VPNs",
     "epss": 0.09576,
-    "epss_percentile": 0.95679
+    "epss_percentile": 0.95688
   },
   {
     "cveID": "CVE-2019-6693",
@@ -1635,7 +1655,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.08269,
-    "epss_percentile": 0.95143
+    "epss_percentile": 0.95153
   },
   {
     "cveID": "CVE-2025-3935",
@@ -1654,7 +1674,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03597,
-    "epss_percentile": 0.89994
+    "epss_percentile": 0.90017
   },
   {
     "cveID": "CVE-2025-4428",
@@ -1711,7 +1731,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.30944,
-    "epss_percentile": 0.98329
+    "epss_percentile": 0.98332
   },
   {
     "cveID": "CVE-2025-34028",
@@ -1730,7 +1750,7 @@
     ],
     "category": "Backup",
     "epss": 0.97604,
-    "epss_percentile": 0.99903
+    "epss_percentile": 0.99902
   },
   {
     "cveID": "CVE-2023-44221",
@@ -1749,7 +1769,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.74559,
-    "epss_percentile": 0.99511
+    "epss_percentile": 0.99512
   },
   {
     "cveID": "CVE-2025-3928",
@@ -1766,7 +1786,7 @@
     "cwes": [],
     "category": "Backup",
     "epss": 0.02577,
-    "epss_percentile": 0.85966
+    "epss_percentile": 0.85997
   },
   {
     "cveID": "CVE-2021-20035",
@@ -1785,7 +1805,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04406,
-    "epss_percentile": 0.91748
+    "epss_percentile": 0.91767
   },
   {
     "cveID": "CVE-2025-22457",
@@ -1842,7 +1862,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.07188,
-    "epss_percentile": 0.94558
+    "epss_percentile": 0.9457
   },
   {
     "cveID": "CVE-2025-21590",
@@ -1860,8 +1880,8 @@
       "CWE-653"
     ],
     "category": "Firewalls",
-    "epss": 0.01749,
-    "epss_percentile": 0.78981
+    "epss": 0.01752,
+    "epss_percentile": 0.79064
   },
   {
     "cveID": "CVE-2024-13161",
@@ -1937,7 +1957,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.01957,
-    "epss_percentile": 0.81327
+    "epss_percentile": 0.81366
   },
   {
     "cveID": "CVE-2025-0108",
@@ -2013,7 +2033,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22748,
-    "epss_percentile": 0.97825
+    "epss_percentile": 0.97829
   },
   {
     "cveID": "CVE-2024-40890",
@@ -2032,7 +2052,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.20734,
-    "epss_percentile": 0.97645
+    "epss_percentile": 0.97649
   },
   {
     "cveID": "CVE-2020-15069",
@@ -2051,7 +2071,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.10392,
-    "epss_percentile": 0.95929
+    "epss_percentile": 0.95938
   },
   {
     "cveID": "CVE-2020-29574",
@@ -2070,7 +2090,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04696,
-    "epss_percentile": 0.92195
+    "epss_percentile": 0.92213
   },
   {
     "cveID": "CVE-2025-23006",
@@ -2089,7 +2109,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.26865,
-    "epss_percentile": 0.98114
+    "epss_percentile": 0.98118
   },
   {
     "cveID": "CVE-2024-55591",
@@ -2127,7 +2147,7 @@
     ],
     "category": "Remote management",
     "epss": 0.34739,
-    "epss_percentile": 0.98492
+    "epss_percentile": 0.98496
   },
   {
     "cveID": "CVE-2025-0282",
@@ -2165,7 +2185,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.30218,
-    "epss_percentile": 0.98294
+    "epss_percentile": 0.98298
   },
   {
     "cveID": "CVE-2024-12356",
@@ -2203,7 +2223,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02954,
-    "epss_percentile": 0.87835
+    "epss_percentile": 0.87861
   },
   {
     "cveID": "CVE-2024-9474",
@@ -2279,7 +2299,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98546,
-    "epss_percentile": 0.99922
+    "epss_percentile": 0.99921
   },
   {
     "cveID": "CVE-2014-2120",
@@ -2298,7 +2318,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22558,
-    "epss_percentile": 0.9781
+    "epss_percentile": 0.97814
   },
   {
     "cveID": "CVE-2024-5910",
@@ -2336,7 +2356,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.15885,
-    "epss_percentile": 0.97035
+    "epss_percentile": 0.97041
   },
   {
     "cveID": "CVE-2024-47575",
@@ -2355,7 +2375,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.95764,
-    "epss_percentile": 0.99872
+    "epss_percentile": 0.99871
   },
   {
     "cveID": "CVE-2024-40711",
@@ -2412,7 +2432,7 @@
     ],
     "category": "VPNs",
     "epss": 0.58323,
-    "epss_percentile": 0.99132
+    "epss_percentile": 0.99133
   },
   {
     "cveID": "CVE-2024-9379",
@@ -2431,7 +2451,7 @@
     ],
     "category": "VPNs",
     "epss": 0.55248,
-    "epss_percentile": 0.9907
+    "epss_percentile": 0.99072
   },
   {
     "cveID": "CVE-2024-23113",
@@ -2450,7 +2470,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.61725,
-    "epss_percentile": 0.99205
+    "epss_percentile": 0.99206
   },
   {
     "cveID": "CVE-2024-29824",
@@ -2508,7 +2528,7 @@
     ],
     "category": "VPNs",
     "epss": 0.98607,
-    "epss_percentile": 0.99923
+    "epss_percentile": 0.99922
   },
   {
     "cveID": "CVE-2024-8190",
@@ -2546,7 +2566,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.2201,
-    "epss_percentile": 0.97765
+    "epss_percentile": 0.97769
   },
   {
     "cveID": "CVE-2024-28986",
@@ -2584,7 +2604,7 @@
     ],
     "category": "Backup",
     "epss": 0.53535,
-    "epss_percentile": 0.99034
+    "epss_percentile": 0.99036
   },
   {
     "cveID": "CVE-2024-28995",
@@ -2641,7 +2661,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.19434,
-    "epss_percentile": 0.97487
+    "epss_percentile": 0.97491
   },
   {
     "cveID": "CVE-2024-20353",
@@ -2718,7 +2738,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98446,
-    "epss_percentile": 0.99919
+    "epss_percentile": 0.99918
   },
   {
     "cveID": "CVE-2024-1709",
@@ -2813,7 +2833,7 @@
     ],
     "category": "VPNs",
     "epss": 0.99999,
-    "epss_percentile": 0.99995
+    "epss_percentile": 0.99996
   },
   {
     "cveID": "CVE-2023-6549",
@@ -2832,7 +2852,7 @@
     ],
     "category": "VPNs",
     "epss": 0.57633,
-    "epss_percentile": 0.99118
+    "epss_percentile": 0.99119
   },
   {
     "cveID": "CVE-2023-6548",
@@ -2851,7 +2871,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03191,
-    "epss_percentile": 0.88715
+    "epss_percentile": 0.8874
   },
   {
     "cveID": "CVE-2023-46805",
@@ -2927,7 +2947,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.89958,
-    "epss_percentile": 0.99796
+    "epss_percentile": 0.99797
   },
   {
     "cveID": "CVE-2023-36845",
@@ -2964,8 +2984,8 @@
       "CWE-306"
     ],
     "category": "Firewalls",
-    "epss": 0.93473,
-    "epss_percentile": 0.99841
+    "epss": 0.93563,
+    "epss_percentile": 0.99842
   },
   {
     "cveID": "CVE-2023-36847",
@@ -3003,7 +3023,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0106,
-    "epss_percentile": 0.66155
+    "epss_percentile": 0.6622
   },
   {
     "cveID": "CVE-2023-4966",
@@ -3041,7 +3061,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.32976,
-    "epss_percentile": 0.98425
+    "epss_percentile": 0.98429
   },
   {
     "cveID": "CVE-2023-20269",
@@ -3060,7 +3080,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.24335,
-    "epss_percentile": 0.97955
+    "epss_percentile": 0.97959
   },
   {
     "cveID": "CVE-2023-38035",
@@ -3098,7 +3118,7 @@
     ],
     "category": "Backup",
     "epss": 0.80599,
-    "epss_percentile": 0.99636
+    "epss_percentile": 0.99637
   },
   {
     "cveID": "CVE-2023-24489",
@@ -3117,7 +3137,7 @@
     ],
     "category": "VPNs",
     "epss": 0.97208,
-    "epss_percentile": 0.99895
+    "epss_percentile": 0.99894
   },
   {
     "cveID": "CVE-2017-18368",
@@ -3155,7 +3175,7 @@
     ],
     "category": "VPNs",
     "epss": 0.63577,
-    "epss_percentile": 0.99245
+    "epss_percentile": 0.99246
   },
   {
     "cveID": "CVE-2023-35078",
@@ -3212,7 +3232,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.82264,
-    "epss_percentile": 0.99669
+    "epss_percentile": 0.9967
   },
   {
     "cveID": "CVE-2023-27997",
@@ -3250,7 +3270,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.28144,
-    "epss_percentile": 0.98187
+    "epss_percentile": 0.98191
   },
   {
     "cveID": "CVE-2023-33010",
@@ -3269,7 +3289,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29024,
-    "epss_percentile": 0.98237
+    "epss_percentile": 0.98241
   },
   {
     "cveID": "CVE-2023-28771",
@@ -3307,7 +3327,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.88432,
-    "epss_percentile": 0.99775
+    "epss_percentile": 0.99776
   },
   {
     "cveID": "CVE-2021-27876",
@@ -3326,7 +3346,7 @@
     ],
     "category": "Backup",
     "epss": 0.13518,
-    "epss_percentile": 0.96616
+    "epss_percentile": 0.96623
   },
   {
     "cveID": "CVE-2021-27877",
@@ -3364,7 +3384,7 @@
     ],
     "category": "Backup",
     "epss": 0.23952,
-    "epss_percentile": 0.97926
+    "epss_percentile": 0.97931
   },
   {
     "cveID": "CVE-2022-41328",
@@ -3383,7 +3403,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.10682,
-    "epss_percentile": 0.96009
+    "epss_percentile": 0.96018
   },
   {
     "cveID": "CVE-2022-42475",
@@ -3421,7 +3441,7 @@
     ],
     "category": "VPNs",
     "epss": 0.08347,
-    "epss_percentile": 0.95184
+    "epss_percentile": 0.95193
   },
   {
     "cveID": "CVE-2022-26500",
@@ -3440,7 +3460,7 @@
     ],
     "category": "Backup",
     "epss": 0.05828,
-    "epss_percentile": 0.93482
+    "epss_percentile": 0.93495
   },
   {
     "cveID": "CVE-2022-26501",
@@ -3459,7 +3479,7 @@
     ],
     "category": "Backup",
     "epss": 0.04104,
-    "epss_percentile": 0.91216
+    "epss_percentile": 0.91235
   },
   {
     "cveID": "CVE-2020-3433",
@@ -3478,7 +3498,7 @@
     ],
     "category": "VPNs",
     "epss": 0.10049,
-    "epss_percentile": 0.95826
+    "epss_percentile": 0.95835
   },
   {
     "cveID": "CVE-2020-3153",
@@ -3497,7 +3517,7 @@
     ],
     "category": "VPNs",
     "epss": 0.28515,
-    "epss_percentile": 0.98209
+    "epss_percentile": 0.98212
   },
   {
     "cveID": "CVE-2022-40684",
@@ -3535,7 +3555,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98767,
-    "epss_percentile": 0.99927
+    "epss_percentile": 0.99926
   },
   {
     "cveID": "CVE-2018-13374",
@@ -3554,7 +3574,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.38088,
-    "epss_percentile": 0.98621
+    "epss_percentile": 0.98624
   },
   {
     "cveID": "CVE-2022-0028",
@@ -3573,7 +3593,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02689,
-    "epss_percentile": 0.86611
+    "epss_percentile": 0.8664
   },
   {
     "cveID": "CVE-2017-15944",
@@ -3590,7 +3610,7 @@
     "cwes": [],
     "category": "Firewalls",
     "epss": 0.9834,
-    "epss_percentile": 0.99917
+    "epss_percentile": 0.99916
   },
   {
     "cveID": "CVE-2017-18362",
@@ -3647,7 +3667,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22583,
-    "epss_percentile": 0.97812
+    "epss_percentile": 0.97816
   },
   {
     "cveID": "CVE-2022-30525",
@@ -3666,7 +3686,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.99944,
-    "epss_percentile": 0.99972
+    "epss_percentile": 0.99973
   },
   {
     "cveID": "CVE-2018-20753",
@@ -3683,7 +3703,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.29551,
-    "epss_percentile": 0.98263
+    "epss_percentile": 0.98267
   },
   {
     "cveID": "CVE-2022-23176",
@@ -3700,7 +3720,7 @@
     "cwes": [],
     "category": "Firewalls",
     "epss": 0.10892,
-    "epss_percentile": 0.96066
+    "epss_percentile": 0.96075
   },
   {
     "cveID": "CVE-2022-1040",
@@ -3738,7 +3758,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.28593,
-    "epss_percentile": 0.98213
+    "epss_percentile": 0.98216
   },
   {
     "cveID": "CVE-2019-7483",
@@ -3757,7 +3777,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0401,
-    "epss_percentile": 0.91027
+    "epss_percentile": 0.91048
   },
   {
     "cveID": "CVE-2022-26318",
@@ -3776,7 +3796,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.78157,
-    "epss_percentile": 0.99589
+    "epss_percentile": 0.9959
   },
   {
     "cveID": "CVE-2021-22941",
@@ -3795,7 +3815,7 @@
     ],
     "category": "VPNs",
     "epss": 0.53585,
-    "epss_percentile": 0.99035
+    "epss_percentile": 0.99036
   },
   {
     "cveID": "CVE-2020-9054",
@@ -3852,7 +3872,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04362,
-    "epss_percentile": 0.9167
+    "epss_percentile": 0.91688
   },
   {
     "cveID": "CVE-2020-1631",
@@ -3872,7 +3892,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04865,
-    "epss_percentile": 0.92425
+    "epss_percentile": 0.92442
   },
   {
     "cveID": "CVE-2019-12991",
@@ -3891,7 +3911,7 @@
     ],
     "category": "VPNs",
     "epss": 0.74067,
-    "epss_percentile": 0.99497
+    "epss_percentile": 0.99498
   },
   {
     "cveID": "CVE-2019-12989",
@@ -3929,7 +3949,7 @@
     ],
     "category": "VPNs",
     "epss": 0.75522,
-    "epss_percentile": 0.9953
+    "epss_percentile": 0.99531
   },
   {
     "cveID": "CVE-2015-4068",
@@ -3967,7 +3987,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.26869,
-    "epss_percentile": 0.98115
+    "epss_percentile": 0.98118
   },
   {
     "cveID": "CVE-2020-8218",
@@ -3986,7 +4006,7 @@
     ],
     "category": "VPNs",
     "epss": 0.33018,
-    "epss_percentile": 0.98427
+    "epss_percentile": 0.9843
   },
   {
     "cveID": "CVE-2021-20038",
@@ -4024,7 +4044,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03642,
-    "epss_percentile": 0.90108
+    "epss_percentile": 0.90131
   },
   {
     "cveID": "CVE-2018-13382",
@@ -4062,7 +4082,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.3067,
-    "epss_percentile": 0.98316
+    "epss_percentile": 0.9832
   },
   {
     "cveID": "CVE-2019-1579",
@@ -4081,7 +4101,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.44159,
-    "epss_percentile": 0.98809
+    "epss_percentile": 0.98811
   },
   {
     "cveID": "CVE-2021-44168",
@@ -4100,7 +4120,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.00906,
-    "epss_percentile": 0.61547
+    "epss_percentile": 0.61598
   },
   {
     "cveID": "CVE-2020-3452",
@@ -4119,7 +4139,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.99992,
-    "epss_percentile": 0.99986
+    "epss_percentile": 0.99985
   },
   {
     "cveID": "CVE-2020-3580",
@@ -4176,7 +4196,7 @@
     ],
     "category": "VPNs",
     "epss": 0.30041,
-    "epss_percentile": 0.98283
+    "epss_percentile": 0.98286
   },
   {
     "cveID": "CVE-2020-8193",
@@ -4195,7 +4215,7 @@
     ],
     "category": "VPNs",
     "epss": 0.97834,
-    "epss_percentile": 0.99907
+    "epss_percentile": 0.99906
   },
   {
     "cveID": "CVE-2020-8195",
@@ -4214,7 +4234,7 @@
     ],
     "category": "VPNs",
     "epss": 0.63861,
-    "epss_percentile": 0.99253
+    "epss_percentile": 0.99254
   },
   {
     "cveID": "CVE-2020-8196",
@@ -4233,7 +4253,7 @@
     ],
     "category": "VPNs",
     "epss": 0.47554,
-    "epss_percentile": 0.98895
+    "epss_percentile": 0.98898
   },
   {
     "cveID": "CVE-2019-19781",
@@ -4269,7 +4289,7 @@
     "cwes": [],
     "category": "VPNs",
     "epss": 0.08091,
-    "epss_percentile": 0.95046
+    "epss_percentile": 0.95057
   },
   {
     "cveID": "CVE-2019-5591",
@@ -4288,7 +4308,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.18566,
-    "epss_percentile": 0.97386
+    "epss_percentile": 0.9739
   },
   {
     "cveID": "CVE-2020-12812",
@@ -4308,7 +4328,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.45379,
-    "epss_percentile": 0.98842
+    "epss_percentile": 0.98844
   },
   {
     "cveID": "CVE-2018-13379",
@@ -4365,7 +4385,7 @@
     ],
     "category": "Remote management",
     "epss": 0.85735,
-    "epss_percentile": 0.9973
+    "epss_percentile": 0.99731
   },
   {
     "cveID": "CVE-2021-22893",
@@ -4384,7 +4404,7 @@
     ],
     "category": "VPNs",
     "epss": 0.88819,
-    "epss_percentile": 0.99781
+    "epss_percentile": 0.99782
   },
   {
     "cveID": "CVE-2020-8243",
@@ -4422,7 +4442,7 @@
     ],
     "category": "VPNs",
     "epss": 0.14146,
-    "epss_percentile": 0.96738
+    "epss_percentile": 0.96744
   },
   {
     "cveID": "CVE-2021-22894",
@@ -4441,7 +4461,7 @@
     ],
     "category": "VPNs",
     "epss": 0.41284,
-    "epss_percentile": 0.98726
+    "epss_percentile": 0.98728
   },
   {
     "cveID": "CVE-2020-8260",
@@ -4479,7 +4499,7 @@
     ],
     "category": "VPNs",
     "epss": 0.22915,
-    "epss_percentile": 0.97837
+    "epss_percentile": 0.9784
   },
   {
     "cveID": "CVE-2019-11510",
@@ -4555,7 +4575,7 @@
     ],
     "category": "Remote management",
     "epss": 0.9116,
-    "epss_percentile": 0.99811
+    "epss_percentile": 0.99812
   },
   {
     "cveID": "CVE-2016-3643",
@@ -4574,7 +4594,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03674,
-    "epss_percentile": 0.90198
+    "epss_percentile": 0.90221
   },
   {
     "cveID": "CVE-2021-20021",
@@ -4593,7 +4613,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.8878,
-    "epss_percentile": 0.9978
+    "epss_percentile": 0.99781
   },
   {
     "cveID": "CVE-2019-7481",
@@ -4631,7 +4651,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.16639,
-    "epss_percentile": 0.97159
+    "epss_percentile": 0.97164
   },
   {
     "cveID": "CVE-2021-20023",
@@ -4650,7 +4670,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.51689,
-    "epss_percentile": 0.98993
+    "epss_percentile": 0.98995
   },
   {
     "cveID": "CVE-2021-20016",
@@ -4669,7 +4689,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.40038,
-    "epss_percentile": 0.9869
+    "epss_percentile": 0.98693
   },
   {
     "cveID": "CVE-2020-12271",
@@ -4688,7 +4708,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43062,
-    "epss_percentile": 0.98776
+    "epss_percentile": 0.98778
   },
   {
     "cveID": "CVE-2019-18988",
@@ -4707,7 +4727,7 @@
     ],
     "category": "Remote management",
     "epss": 0.04707,
-    "epss_percentile": 0.9221
+    "epss_percentile": 0.92229
   },
   {
     "cveID": "CVE-2020-29583",

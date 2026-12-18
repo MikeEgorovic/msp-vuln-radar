@@ -6,18 +6,18 @@
     "product": "Multiple Firewalls",
     "category": "Firewalls",
     "added": "2026-12-16",
-    "epss": 0.94874,
+    "epss": 0.99931,
     "ransomware": "Unknown",
     "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 33,
+      "epss": 35,
       "recency": 30,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
-    "score": 78
+    "score": 80
   },
   {
     "cveID": "CVE-2026-0257",
@@ -1960,6 +1960,26 @@
     "score": 49
   },
   {
+    "cveID": "CVE-2026-131524",
+    "euvd_id": "EUVD-2026-158613",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": 0.09441,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 3,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 48
+  },
+  {
     "cveID": "CVE-2024-28987",
     "euvd_id": "EUVD-2024-26049",
     "vendor": "SolarWinds",
@@ -2006,7 +2026,7 @@
     "product": "Junos OS",
     "category": "Firewalls",
     "added": "2023-11-13",
-    "epss": 0.93473,
+    "epss": 0.93563,
     "ransomware": "Unknown",
     "description": "Juniper Junos OS on SRX Series contains a missing authentication for critical function vulnerability that allows an unauthenticated, network-based attacker to cause limited impact to the file system integrity. With a specific request to user.php that doesn't require authentication, an attacker is able to upload arbitrary files via J-Web, leading to a loss of integrity for a certain part of the file system, which may allow chaining to other vulnerabilities.",
     "source": "CISA + EU",
@@ -2060,6 +2080,26 @@
     "score": 48
   },
   {
+    "cveID": "CVE-2026-142383",
+    "euvd_id": "EUVD-2026-152097",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": 0.04795,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 2,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 47
+  },
+  {
     "cveID": "CVE-2026-0342",
     "euvd_id": "EUVD-2026-152142",
     "vendor": "Palo Alto Networks",
@@ -2086,7 +2126,7 @@
     "product": "Acronis Backup",
     "category": "Backup",
     "added": "2026-12-03",
-    "epss": 0.04833,
+    "epss": 0.04853,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
     "source": "CISA + EU",
@@ -2240,15 +2280,15 @@
     "score": 47
   },
   {
-    "cveID": "CVE-2026-142383",
-    "euvd_id": "EUVD-2026-152097",
-    "vendor": "Fortinet",
-    "product": "FortiWeb",
-    "category": "Firewalls",
+    "cveID": "CVE-2026-58073",
+    "euvd_id": "EUVD-2026-52758",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "category": "Backup",
     "added": "2026-12-16",
-    "epss": 0.02469,
+    "epss": 0.01531,
     "ransomware": "Unknown",
-    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
@@ -2400,55 +2440,35 @@
     "score": 46
   },
   {
+    "cveID": "CVE-2026-151754",
+    "euvd_id": "EUVD-2026-158841",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "category": "Firewalls",
+    "added": "2026-12-17",
+    "epss": 0.01145,
+    "ransomware": "Unknown",
+    "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 0,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 45
+  },
+  {
     "cveID": "CVE-2026-58072",
     "euvd_id": "EUVD-2026-52761",
     "vendor": "Veeam",
     "product": "Service Provider Console",
     "category": "Backup",
     "added": "2026-12-16",
-    "epss": 0.00474,
+    "epss": 0.01285,
     "ransomware": "Unknown",
     "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 0,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 45
-  },
-  {
-    "cveID": "CVE-2026-58073",
-    "euvd_id": "EUVD-2026-52758",
-    "vendor": "Veeam",
-    "product": "Service Provider Console",
-    "category": "Backup",
-    "added": "2026-12-16",
-    "epss": 0.00317,
-    "ransomware": "Unknown",
-    "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 0,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 45
-  },
-  {
-    "cveID": "CVE-2026-131524",
-    "euvd_id": "EUVD-2026-158613",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-    "category": "Firewalls",
-    "added": "2026-12-16",
-    "epss": null,
-    "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 0,
@@ -4080,26 +4100,6 @@
     "score": 26
   },
   {
-    "cveID": "CVE-2025-40602",
-    "euvd_id": "EUVD-2025-204255",
-    "vendor": "SonicWall",
-    "product": "SMA1000 appliance",
-    "category": "Firewalls",
-    "added": "2025-12-17",
-    "epss": 0.02766,
-    "ransomware": "Unknown",
-    "description": "SonicWall SMA1000 contains a missing authorization vulnerability that could allow for privilege escalation appliance management console (AMC) of affected devices.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 26
-  },
-  {
     "cveID": "CVE-2025-32756",
     "euvd_id": "EUVD-2025-14705",
     "vendor": "Fortinet",
@@ -4660,6 +4660,26 @@
     "score": 17
   },
   {
+    "cveID": "CVE-2025-40602",
+    "euvd_id": "EUVD-2025-204255",
+    "vendor": "SonicWall",
+    "product": "SMA1000 appliance",
+    "category": "Firewalls",
+    "added": "2025-12-17",
+    "epss": 0.02766,
+    "ransomware": "Unknown",
+    "description": "SonicWall SMA1000 contains a missing authorization vulnerability that could allow for privilege escalation appliance management console (AMC) of affected devices.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 16
+  },
+  {
     "cveID": "CVE-2025-8876",
     "euvd_id": "EUVD-2025-24822",
     "vendor": "N-able",
@@ -4746,7 +4766,7 @@
     "product": "Junos OS",
     "category": "Firewalls",
     "added": "2025-03-13",
-    "epss": 0.01749,
+    "epss": 0.01752,
     "ransomware": "Unknown",
     "description": "Juniper Junos OS contains an improper isolation or compartmentalization vulnerability. This vulnerability could allows a local attacker with high privileges to inject arbitrary code.",
     "source": "CISA + EU",

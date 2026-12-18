@@ -1,5 +1,28 @@
 [
   {
+    "cveID": "CVE-2026-151754",
+    "vendorProject": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "dateAdded": "2026-12-17",
+    "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+    "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "dueDate": "2026-12-20",
+    "knownRansomwareCampaignUse": "Unknown",
+    "forensicTriage": "Yes",
+    "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+    "cwes": [
+      "CWE-78",
+      "CWE-306"
+    ],
+    "category": "Firewalls",
+    "epss": 0.01145,
+    "epss_percentile": 0.68357,
+    "eu_exploited": true,
+    "euvd_id": "EUVD-2026-158841",
+    "eu_exploited_since": "Dec 17, 2026, 12:00:00 AM"
+  },
+  {
     "cveID": "CVE-2026-58072",
     "vendorProject": "Veeam",
     "product": "Service Provider Console",
@@ -15,11 +38,11 @@
       "CWE-22"
     ],
     "category": "Backup",
-    "epss": 0.00474,
-    "epss_percentile": 0.42537,
+    "epss": 0.01285,
+    "epss_percentile": 0.7163,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-52761",
-    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+    "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
   },
   {
     "cveID": "CVE-2026-58073",
@@ -37,11 +60,11 @@
       "CWE-288"
     ],
     "category": "Backup",
-    "epss": 0.00317,
-    "epss_percentile": 0.26279,
+    "epss": 0.01531,
+    "epss_percentile": 0.76098,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-52758",
-    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+    "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
   },
   {
     "cveID": "CVE-2022-0342",
@@ -59,11 +82,11 @@
       "CWE-287"
     ],
     "category": "Firewalls",
-    "epss": 0.94874,
-    "epss_percentile": 0.99861,
+    "epss": 0.99931,
+    "epss_percentile": 0.9997,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-15502",
-    "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
+    "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
   },
   {
     "cveID": "CVE-2026-142383",
@@ -81,8 +104,8 @@
       "CWE-22"
     ],
     "category": "Firewalls",
-    "epss": 0.02469,
-    "epss_percentile": 0.85287,
+    "epss": 0.04795,
+    "epss_percentile": 0.92347,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-152097",
     "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
@@ -103,8 +126,8 @@
       "CWE-122"
     ],
     "category": "Firewalls",
-    "epss": null,
-    "epss_percentile": null,
+    "epss": 0.09441,
+    "epss_percentile": 0.95638,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-158613",
     "eu_exploited_since": "Dec 16, 2026, 12:00:00 AM"
@@ -126,7 +149,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04002,
-    "epss_percentile": 0.91012,
+    "epss_percentile": 0.91034,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-152089",
     "eu_exploited_since": "Dec 9, 2026, 12:00:00 AM"
@@ -148,7 +171,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04324,
-    "epss_percentile": 0.91605,
+    "epss_percentile": 0.91624,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-152142",
     "eu_exploited_since": "Dec 10, 2026, 12:00:00 AM"
@@ -169,8 +192,8 @@
       "CWE-863"
     ],
     "category": "Backup",
-    "epss": 0.04833,
-    "epss_percentile": 0.92383,
+    "epss": 0.04853,
+    "epss_percentile": 0.92428,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-143373",
     "eu_exploited_since": "Dec 3, 2026, 12:00:00 AM"
@@ -192,7 +215,7 @@
     ],
     "category": "Remote management",
     "epss": 0.0186,
-    "epss_percentile": 0.80292,
+    "epss_percentile": 0.80335,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-132805",
     "eu_exploited_since": "Nov 23, 2026, 12:00:00 AM"
@@ -215,7 +238,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.03269,
-    "epss_percentile": 0.88996,
+    "epss_percentile": 0.8902,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-124481",
     "eu_exploited_since": "Nov 13, 2026, 12:00:00 AM"
@@ -259,7 +282,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.77091,
-    "epss_percentile": 0.99564,
+    "epss_percentile": 0.99565,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-115149",
     "eu_exploited_since": "Nov 10, 2026, 12:00:00 AM"
@@ -281,7 +304,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0804,
-    "epss_percentile": 0.95021,
+    "epss_percentile": 0.95031,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-118429",
     "eu_exploited_since": "Nov 6, 2026, 12:00:00 AM"
@@ -303,7 +326,7 @@
     ],
     "category": "VPNs",
     "epss": 0.07772,
-    "epss_percentile": 0.94891,
+    "epss_percentile": 0.94902,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-115872",
     "eu_exploited_since": "Oct 30, 2026, 12:00:00 AM"
@@ -327,7 +350,7 @@
     ],
     "category": "VPNs",
     "epss": 0.00997,
-    "epss_percentile": 0.64346,
+    "epss_percentile": 0.64408,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-102437",
     "eu_exploited_since": "Oct 30, 2026, 12:00:00 AM"
@@ -349,7 +372,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.08981,
-    "epss_percentile": 0.95476,
+    "epss_percentile": 0.95484,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-112462",
     "eu_exploited_since": "Oct 29, 2026, 12:00:00 AM"
@@ -371,7 +394,7 @@
     ],
     "category": "Remote management",
     "epss": 0.60662,
-    "epss_percentile": 0.99183,
+    "epss_percentile": 0.99184,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-102427",
     "eu_exploited_since": "Oct 16, 2026, 12:00:00 AM"
@@ -393,7 +416,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.01365,
-    "epss_percentile": 0.73206,
+    "epss_percentile": 0.73261,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-209452",
     "eu_exploited_since": "Oct 16, 2026, 12:00:00 AM"
@@ -415,7 +438,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02365,
-    "epss_percentile": 0.84614,
+    "epss_percentile": 0.84647,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-101495",
     "eu_exploited_since": "Oct 14, 2026, 12:00:00 AM"
@@ -459,7 +482,7 @@
     ],
     "category": "VPNs",
     "epss": 0.11406,
-    "epss_percentile": 0.96186,
+    "epss_percentile": 0.96195,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-92065",
     "eu_exploited_since": "Oct 2, 2026, 12:00:00 AM"
@@ -482,7 +505,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.48443,
-    "epss_percentile": 0.98917,
+    "epss_percentile": 0.9892,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-91042",
     "eu_exploited_since": "Oct 1, 2026, 12:00:00 AM"
@@ -504,7 +527,7 @@
     ],
     "category": "VPNs",
     "epss": 0.76566,
-    "epss_percentile": 0.99553,
+    "epss_percentile": 0.99554,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-87959",
     "eu_exploited_since": "Sep 27, 2026, 12:00:00 AM"
@@ -570,7 +593,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43286,
-    "epss_percentile": 0.98782,
+    "epss_percentile": 0.98784,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-75009",
     "eu_exploited_since": "Sep 22, 2026, 12:00:00 AM"
@@ -592,7 +615,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0148,
-    "epss_percentile": 0.75225,
+    "epss_percentile": 0.75274,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-37030",
     "eu_exploited_since": "Sep 21, 2026, 12:00:00 AM"
@@ -614,7 +637,7 @@
     ],
     "category": "Backup",
     "epss": 0.00295,
-    "epss_percentile": 0.23421,
+    "epss_percentile": 0.23391,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-82595",
     "eu_exploited_since": "Sep 16, 2026, 12:00:00 AM"
@@ -637,7 +660,7 @@
     ],
     "category": "Remote management",
     "epss": 0.01317,
-    "epss_percentile": 0.72218,
+    "epss_percentile": 0.72274,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-74053",
     "eu_exploited_since": "Sep 11, 2026, 12:00:00 AM"
@@ -659,7 +682,7 @@
     ],
     "category": "VPNs",
     "epss": 0.74238,
-    "epss_percentile": 0.99501,
+    "epss_percentile": 0.99502,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-62395",
     "eu_exploited_since": "Sep 9, 2026, 12:00:00 AM"
@@ -682,7 +705,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04021,
-    "epss_percentile": 0.9105,
+    "epss_percentile": 0.91071,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-2223",
     "eu_exploited_since": "Sep 9, 2026, 12:00:00 AM"
@@ -704,7 +727,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.88658,
-    "epss_percentile": 0.99778,
+    "epss_percentile": 0.99779,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-9438",
     "eu_exploited_since": "Sep 9, 2026, 12:00:00 AM"
@@ -726,7 +749,7 @@
     ],
     "category": "Remote management",
     "epss": 0.15385,
-    "epss_percentile": 0.96936,
+    "epss_percentile": 0.96942,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-72041",
     "eu_exploited_since": "Sep 8, 2026, 12:00:00 AM"
@@ -771,7 +794,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.63099,
-    "epss_percentile": 0.99235,
+    "epss_percentile": 0.99236,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-69707",
     "eu_exploited_since": "Sep 2, 2026, 12:00:00 AM"
@@ -793,7 +816,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03579,
-    "epss_percentile": 0.89946,
+    "epss_percentile": 0.89969,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-40307",
     "eu_exploited_since": "Aug 26, 2026, 12:00:00 AM"
@@ -815,7 +838,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02177,
-    "epss_percentile": 0.83246,
+    "epss_percentile": 0.83282,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-56643",
     "eu_exploited_since": "Aug 11, 2026, 12:00:00 AM"
@@ -837,7 +860,7 @@
     ],
     "category": "Remote management",
     "epss": 0.43884,
-    "epss_percentile": 0.98803,
+    "epss_percentile": 0.98805,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-51918",
     "eu_exploited_since": "Aug 4, 2026, 12:00:00 AM"
@@ -859,7 +882,7 @@
     ],
     "category": "Remote management",
     "epss": 0.48385,
-    "epss_percentile": 0.98917,
+    "epss_percentile": 0.98919,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-52010",
     "eu_exploited_since": "Aug 3, 2026, 12:00:00 AM"
@@ -881,7 +904,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.4253,
-    "epss_percentile": 0.98762,
+    "epss_percentile": 0.98765,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-50404",
     "eu_exploited_since": "Jul 29, 2026, 12:00:00 AM"
@@ -903,7 +926,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29499,
-    "epss_percentile": 0.9826,
+    "epss_percentile": 0.98263,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-207440",
     "eu_exploited_since": "Jul 27, 2026, 12:00:00 AM"
@@ -925,7 +948,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.79685,
-    "epss_percentile": 0.99617,
+    "epss_percentile": 0.99618,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-47700",
     "eu_exploited_since": "Jul 22, 2026, 12:00:00 AM"
@@ -947,7 +970,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.7667,
-    "epss_percentile": 0.99556,
+    "epss_percentile": 0.99557,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-35443",
     "eu_exploited_since": "Jul 16, 2026, 12:00:00 AM"
@@ -991,7 +1014,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.91476,
-    "epss_percentile": 0.99815,
+    "epss_percentile": 0.99816,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-44404",
     "eu_exploited_since": "Jul 14, 2026, 12:00:00 AM"
@@ -1145,7 +1168,7 @@
     ],
     "category": "VPNs",
     "epss": 0.34963,
-    "epss_percentile": 0.98503,
+    "epss_percentile": 0.98506,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-28396",
     "eu_exploited_since": "May 7, 2026, 12:00:00 AM"
@@ -1167,7 +1190,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43259,
-    "epss_percentile": 0.98781,
+    "epss_percentile": 0.98783,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-27879",
     "eu_exploited_since": "May 6, 2026, 12:00:00 AM"
@@ -1255,7 +1278,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.97735,
-    "epss_percentile": 0.99905,
+    "epss_percentile": 0.99904,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-5681",
     "eu_exploited_since": "Apr 13, 2026, 12:00:00 AM"
@@ -1321,7 +1344,7 @@
     ],
     "category": "VPNs",
     "epss": 0.87002,
-    "epss_percentile": 0.99751,
+    "epss_percentile": 0.99752,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-14546",
     "eu_exploited_since": "Mar 30, 2026, 12:00:00 AM"
@@ -1343,7 +1366,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.94544,
-    "epss_percentile": 0.99856,
+    "epss_percentile": 0.99857,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-9444",
     "eu_exploited_since": "Mar 19, 2026, 12:00:00 AM"
@@ -1453,7 +1476,7 @@
     ],
     "category": "Remote management",
     "epss": 0.84181,
-    "epss_percentile": 0.997,
+    "epss_percentile": 0.99701,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-206426",
     "eu_exploited_since": "Feb 3, 2026, 12:00:00 AM"
@@ -1475,7 +1498,7 @@
     ],
     "category": "VPNs",
     "epss": 0.98688,
-    "epss_percentile": 0.99925,
+    "epss_percentile": 0.99924,
     "eu_exploited": true,
     "euvd_id": "EUVD-2026-4940",
     "eu_exploited_since": "Jan 29, 2026, 12:00:00 AM"
@@ -1519,7 +1542,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29517,
-    "epss_percentile": 0.9826,
+    "epss_percentile": 0.98264,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-204437",
     "eu_exploited_since": "Dec 19, 2025, 12:00:00 AM"
@@ -1542,7 +1565,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02766,
-    "epss_percentile": 0.86997,
+    "epss_percentile": 0.87026,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-204255",
     "eu_exploited_since": "Dec 17, 2025, 12:00:00 AM"
@@ -1564,7 +1587,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.7007,
-    "epss_percentile": 0.994,
+    "epss_percentile": 0.99401,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-202198",
     "eu_exploited_since": "Dec 16, 2025, 12:00:00 AM"
@@ -1586,7 +1609,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.62453,
-    "epss_percentile": 0.99219,
+    "epss_percentile": 0.9922,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-198020",
     "eu_exploited_since": "Nov 18, 2025, 12:00:00 AM"
@@ -1652,7 +1675,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.614,
-    "epss_percentile": 0.99198,
+    "epss_percentile": 0.99199,
     "eu_exploited": true,
     "euvd_id": "EUVD-2015-7655",
     "eu_exploited_since": "Oct 2, 2025, 12:00:00 AM"
@@ -1696,7 +1719,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.72116,
-    "epss_percentile": 0.99451,
+    "epss_percentile": 0.99452,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-31140",
     "eu_exploited_since": "Sep 25, 2025, 12:00:00 AM"
@@ -1718,7 +1741,7 @@
     ],
     "category": "VPNs",
     "epss": 0.24346,
-    "epss_percentile": 0.97955,
+    "epss_percentile": 0.9796,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-25838",
     "eu_exploited_since": "Aug 26, 2025, 12:00:00 AM"
@@ -1740,7 +1763,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03481,
-    "epss_percentile": 0.89663,
+    "epss_percentile": 0.89687,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-49530",
     "eu_exploited_since": "Aug 25, 2025, 12:00:00 AM"
@@ -1762,7 +1785,7 @@
     ],
     "category": "VPNs",
     "epss": 0.36308,
-    "epss_percentile": 0.98553,
+    "epss_percentile": 0.98556,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-48915",
     "eu_exploited_since": "Aug 25, 2025, 12:00:00 AM"
@@ -1782,7 +1805,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.04006,
-    "epss_percentile": 0.9102,
+    "epss_percentile": 0.91041,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-24822",
     "eu_exploited_since": "Aug 13, 2025, 12:00:00 AM"
@@ -1802,7 +1825,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.0235,
-    "epss_percentile": 0.84508,
+    "epss_percentile": 0.84541,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-24823",
     "eu_exploited_since": "Aug 13, 2025, 12:00:00 AM"
@@ -1868,7 +1891,7 @@
     ],
     "category": "VPNs",
     "epss": 0.09576,
-    "epss_percentile": 0.95679,
+    "epss_percentile": 0.95688,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-19085",
     "eu_exploited_since": "Jun 30, 2025, 12:00:00 AM"
@@ -1890,7 +1913,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.08269,
-    "epss_percentile": 0.95143,
+    "epss_percentile": 0.95153,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-16251",
     "eu_exploited_since": "Jun 25, 2025, 12:00:00 AM"
@@ -1912,7 +1935,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03597,
-    "epss_percentile": 0.89994,
+    "epss_percentile": 0.90017,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-12502",
     "eu_exploited_since": "Jun 2, 2025, 12:00:00 AM"
@@ -1978,7 +2001,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.30944,
-    "epss_percentile": 0.98329,
+    "epss_percentile": 0.98332,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-14705",
     "eu_exploited_since": "May 14, 2025, 12:00:00 AM"
@@ -2000,7 +2023,7 @@
     ],
     "category": "Backup",
     "epss": 0.97604,
-    "epss_percentile": 0.99903,
+    "epss_percentile": 0.99902,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-12275",
     "eu_exploited_since": "May 2, 2025, 12:00:00 AM"
@@ -2022,7 +2045,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.74559,
-    "epss_percentile": 0.99511,
+    "epss_percentile": 0.99512,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-48580",
     "eu_exploited_since": "May 1, 2025, 12:00:00 AM"
@@ -2042,7 +2065,7 @@
     "cwes": [],
     "category": "Backup",
     "epss": 0.02577,
-    "epss_percentile": 0.85966,
+    "epss_percentile": 0.85997,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-12508",
     "eu_exploited_since": "Apr 28, 2025, 12:00:00 AM"
@@ -2064,7 +2087,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04406,
-    "epss_percentile": 0.91748,
+    "epss_percentile": 0.91767,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7498",
     "eu_exploited_since": "Apr 16, 2025, 12:00:00 AM"
@@ -2130,7 +2153,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.07188,
-    "epss_percentile": 0.94558,
+    "epss_percentile": 0.9457,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-3725",
     "eu_exploited_since": "Mar 18, 2025, 12:00:00 AM"
@@ -2151,8 +2174,8 @@
       "CWE-653"
     ],
     "category": "Firewalls",
-    "epss": 0.01749,
-    "epss_percentile": 0.78981,
+    "epss": 0.01752,
+    "epss_percentile": 0.79064,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-6303",
     "eu_exploited_since": "Mar 13, 2025, 12:00:00 AM"
@@ -2240,7 +2263,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.01957,
-    "epss_percentile": 0.81327,
+    "epss_percentile": 0.81366,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-1508",
     "eu_exploited_since": "Feb 20, 2025, 12:00:00 AM"
@@ -2328,7 +2351,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22748,
-    "epss_percentile": 0.97825,
+    "epss_percentile": 0.97829,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-38851",
     "eu_exploited_since": "Feb 11, 2025, 12:00:00 AM"
@@ -2350,7 +2373,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.20734,
-    "epss_percentile": 0.97645,
+    "epss_percentile": 0.97649,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-38809",
     "eu_exploited_since": "Feb 11, 2025, 12:00:00 AM"
@@ -2372,7 +2395,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.10392,
-    "epss_percentile": 0.95929,
+    "epss_percentile": 0.95938,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-7197",
     "eu_exploited_since": "Feb 6, 2025, 12:00:00 AM"
@@ -2394,7 +2417,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04696,
-    "epss_percentile": 0.92195,
+    "epss_percentile": 0.92213,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-21936",
     "eu_exploited_since": "Feb 6, 2025, 12:00:00 AM"
@@ -2416,7 +2439,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.26865,
-    "epss_percentile": 0.98114,
+    "epss_percentile": 0.98118,
     "eu_exploited": true,
     "euvd_id": "EUVD-2025-3070",
     "eu_exploited_since": "Jan 24, 2025, 12:00:00 AM"
@@ -2460,7 +2483,7 @@
     ],
     "category": "Remote management",
     "epss": 0.34739,
-    "epss_percentile": 0.98492,
+    "epss_percentile": 0.98496,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-51049",
     "eu_exploited_since": "Jan 13, 2025, 12:00:00 AM"
@@ -2504,7 +2527,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.30218,
-    "epss_percentile": 0.98294,
+    "epss_percentile": 0.98298,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-31982",
     "eu_exploited_since": "Dec 30, 2024, 12:00:00 AM"
@@ -2548,7 +2571,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02954,
-    "epss_percentile": 0.87835,
+    "epss_percentile": 0.87861,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-34151",
     "eu_exploited_since": "Dec 3, 2024, 12:00:00 AM"
@@ -2636,7 +2659,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98546,
-    "epss_percentile": 0.99922,
+    "epss_percentile": 0.99921,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-49955",
     "eu_exploited_since": "Nov 14, 2024, 12:00:00 AM"
@@ -2658,7 +2681,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22558,
-    "epss_percentile": 0.9781,
+    "epss_percentile": 0.97814,
     "eu_exploited": true,
     "euvd_id": "EUVD-2014-2160",
     "eu_exploited_since": "Nov 12, 2024, 12:00:00 AM"
@@ -2702,7 +2725,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.15885,
-    "epss_percentile": 0.97035,
+    "epss_percentile": 0.97041,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-18196",
     "eu_exploited_since": "Oct 24, 2024, 12:00:00 AM"
@@ -2724,7 +2747,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.95764,
-    "epss_percentile": 0.99872,
+    "epss_percentile": 0.99871,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-42531",
     "eu_exploited_since": "Oct 23, 2024, 12:00:00 AM"
@@ -2790,7 +2813,7 @@
     ],
     "category": "VPNs",
     "epss": 0.58323,
-    "epss_percentile": 0.99132,
+    "epss_percentile": 0.99133,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-49898",
     "eu_exploited_since": "Oct 9, 2024, 12:00:00 AM"
@@ -2812,7 +2835,7 @@
     ],
     "category": "VPNs",
     "epss": 0.55248,
-    "epss_percentile": 0.9907,
+    "epss_percentile": 0.99072,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-49897",
     "eu_exploited_since": "Oct 9, 2024, 12:00:00 AM"
@@ -2834,7 +2857,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.61725,
-    "epss_percentile": 0.99205,
+    "epss_percentile": 0.99206,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-20638",
     "eu_exploited_since": "Oct 9, 2024, 12:00:00 AM"
@@ -2901,7 +2924,7 @@
     ],
     "category": "VPNs",
     "epss": 0.98607,
-    "epss_percentile": 0.99923,
+    "epss_percentile": 0.99922,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-49510",
     "eu_exploited_since": "Sep 19, 2024, 12:00:00 AM"
@@ -2945,7 +2968,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.2201,
-    "epss_percentile": 0.97765,
+    "epss_percentile": 0.97769,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-38613",
     "eu_exploited_since": "Sep 9, 2024, 12:00:00 AM"
@@ -2989,7 +3012,7 @@
     ],
     "category": "Backup",
     "epss": 0.53535,
-    "epss_percentile": 0.99034,
+    "epss_percentile": 0.99036,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-49555",
     "eu_exploited_since": "Jul 29, 2024, 12:00:00 AM"
@@ -3055,7 +3078,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.19434,
-    "epss_percentile": 0.97487,
+    "epss_percentile": 0.97491,
     "eu_exploited": true,
     "euvd_id": "EUVD-2024-18074",
     "eu_exploited_since": "Apr 24, 2024, 12:00:00 AM"
@@ -3144,7 +3167,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98446,
-    "epss_percentile": 0.99919,
+    "epss_percentile": 0.99918,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-52821",
     "eu_exploited_since": "Mar 25, 2024, 12:00:00 AM"
@@ -3254,7 +3277,7 @@
     ],
     "category": "VPNs",
     "epss": 0.99999,
-    "epss_percentile": 0.99995,
+    "epss_percentile": 0.99996,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-39117",
     "eu_exploited_since": "Jan 18, 2024, 12:00:00 AM"
@@ -3276,7 +3299,7 @@
     ],
     "category": "VPNs",
     "epss": 0.57633,
-    "epss_percentile": 0.99118,
+    "epss_percentile": 0.99119,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-58779",
     "eu_exploited_since": "Jan 17, 2024, 12:00:00 AM"
@@ -3298,7 +3321,7 @@
     ],
     "category": "VPNs",
     "epss": 0.03191,
-    "epss_percentile": 0.88715,
+    "epss_percentile": 0.8874,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-58778",
     "eu_exploited_since": "Jan 17, 2024, 12:00:00 AM"
@@ -3386,7 +3409,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.89958,
-    "epss_percentile": 0.99796,
+    "epss_percentile": 0.99797,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-40764",
     "eu_exploited_since": "Nov 13, 2023, 12:00:00 AM"
@@ -3429,8 +3452,8 @@
       "CWE-306"
     ],
     "category": "Firewalls",
-    "epss": 0.93473,
-    "epss_percentile": 0.99841,
+    "epss": 0.93563,
+    "epss_percentile": 0.99842,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-40766",
     "eu_exploited_since": "Nov 13, 2023, 12:00:00 AM"
@@ -3474,7 +3497,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0106,
-    "epss_percentile": 0.66155,
+    "epss_percentile": 0.6622,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-40771",
     "eu_exploited_since": "Nov 13, 2023, 12:00:00 AM"
@@ -3518,7 +3541,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.32976,
-    "epss_percentile": 0.98425,
+    "epss_percentile": 0.98429,
     "eu_exploited": true,
     "euvd_id": "EUVD-2017-15938",
     "eu_exploited_since": "Sep 18, 2023, 12:00:00 AM"
@@ -3540,7 +3563,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.24335,
-    "epss_percentile": 0.97955,
+    "epss_percentile": 0.97959,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-24448",
     "eu_exploited_since": "Sep 13, 2023, 12:00:00 AM"
@@ -3584,7 +3607,7 @@
     ],
     "category": "Backup",
     "epss": 0.80599,
-    "epss_percentile": 0.99636,
+    "epss_percentile": 0.99637,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-31287",
     "eu_exploited_since": "Aug 22, 2023, 12:00:00 AM"
@@ -3606,7 +3629,7 @@
     ],
     "category": "VPNs",
     "epss": 0.97208,
-    "epss_percentile": 0.99895,
+    "epss_percentile": 0.99894,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-28507",
     "eu_exploited_since": "Aug 16, 2023, 12:00:00 AM"
@@ -3650,7 +3673,7 @@
     ],
     "category": "VPNs",
     "epss": 0.63577,
-    "epss_percentile": 0.99245,
+    "epss_percentile": 0.99246,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-39116",
     "eu_exploited_since": "Jul 31, 2023, 12:00:00 AM"
@@ -3716,7 +3739,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.82264,
-    "epss_percentile": 0.99669,
+    "epss_percentile": 0.9967,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-31717",
     "eu_exploited_since": "Jun 23, 2023, 12:00:00 AM"
@@ -3760,7 +3783,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.28144,
-    "epss_percentile": 0.98187,
+    "epss_percentile": 0.98191,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-37198",
     "eu_exploited_since": "Jun 5, 2023, 12:00:00 AM"
@@ -3782,7 +3805,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.29024,
-    "epss_percentile": 0.98237,
+    "epss_percentile": 0.98241,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-37199",
     "eu_exploited_since": "Jun 5, 2023, 12:00:00 AM"
@@ -3826,7 +3849,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.88432,
-    "epss_percentile": 0.99775,
+    "epss_percentile": 0.99776,
     "eu_exploited": true,
     "euvd_id": "EUVD-2023-34316",
     "eu_exploited_since": "May 26, 2023, 12:00:00 AM"
@@ -3848,7 +3871,7 @@
     ],
     "category": "Backup",
     "epss": 0.13518,
-    "epss_percentile": 0.96616,
+    "epss_percentile": 0.96623,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-14614",
     "eu_exploited_since": "Apr 7, 2023, 12:00:00 AM"
@@ -3892,7 +3915,7 @@
     ],
     "category": "Backup",
     "epss": 0.23952,
-    "epss_percentile": 0.97926,
+    "epss_percentile": 0.97931,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-14616",
     "eu_exploited_since": "Apr 7, 2023, 12:00:00 AM"
@@ -3914,7 +3937,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.10682,
-    "epss_percentile": 0.96009,
+    "epss_percentile": 0.96018,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-44535",
     "eu_exploited_since": "Mar 14, 2023, 12:00:00 AM"
@@ -3958,7 +3981,7 @@
     ],
     "category": "VPNs",
     "epss": 0.08347,
-    "epss_percentile": 0.95184,
+    "epss_percentile": 0.95193,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-32019",
     "eu_exploited_since": "Dec 13, 2022, 12:00:00 AM"
@@ -3980,7 +4003,7 @@
     ],
     "category": "Backup",
     "epss": 0.05828,
-    "epss_percentile": 0.93482,
+    "epss_percentile": 0.93495,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-31058",
     "eu_exploited_since": "Dec 13, 2022, 12:00:00 AM"
@@ -4002,7 +4025,7 @@
     ],
     "category": "Backup",
     "epss": 0.04104,
-    "epss_percentile": 0.91216,
+    "epss_percentile": 0.91235,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-31059",
     "eu_exploited_since": "Dec 13, 2022, 12:00:00 AM"
@@ -4024,7 +4047,7 @@
     ],
     "category": "VPNs",
     "epss": 0.10049,
-    "epss_percentile": 0.95826,
+    "epss_percentile": 0.95835,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-24704",
     "eu_exploited_since": "Oct 24, 2022, 12:00:00 AM"
@@ -4046,7 +4069,7 @@
     ],
     "category": "VPNs",
     "epss": 0.28515,
-    "epss_percentile": 0.98209,
+    "epss_percentile": 0.98212,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-24424",
     "eu_exploited_since": "Oct 24, 2022, 12:00:00 AM"
@@ -4090,7 +4113,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.98767,
-    "epss_percentile": 0.99927,
+    "epss_percentile": 0.99926,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-42644",
     "eu_exploited_since": "Sep 23, 2022, 12:00:00 AM"
@@ -4112,7 +4135,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.38088,
-    "epss_percentile": 0.98621,
+    "epss_percentile": 0.98624,
     "eu_exploited": true,
     "euvd_id": "EUVD-2018-5318",
     "eu_exploited_since": "Sep 8, 2022, 12:00:00 AM"
@@ -4134,7 +4157,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.02689,
-    "epss_percentile": 0.86611,
+    "epss_percentile": 0.8664,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-15249",
     "eu_exploited_since": "Aug 22, 2022, 12:00:00 AM"
@@ -4154,7 +4177,7 @@
     "cwes": [],
     "category": "Firewalls",
     "epss": 0.9834,
-    "epss_percentile": 0.99917,
+    "epss_percentile": 0.99916,
     "eu_exploited": true,
     "euvd_id": "EUVD-2017-7360",
     "eu_exploited_since": "Aug 18, 2022, 12:00:00 AM"
@@ -4220,7 +4243,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.22583,
-    "epss_percentile": 0.97812,
+    "epss_percentile": 0.97816,
     "eu_exploited": true,
     "euvd_id": "EUVD-2016-7290",
     "eu_exploited_since": "May 24, 2022, 12:00:00 AM"
@@ -4242,7 +4265,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.99944,
-    "epss_percentile": 0.99972,
+    "epss_percentile": 0.99973,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-52385",
     "eu_exploited_since": "May 16, 2022, 12:00:00 AM"
@@ -4262,7 +4285,7 @@
     "cwes": [],
     "category": "Remote management",
     "epss": 0.29551,
-    "epss_percentile": 0.98263,
+    "epss_percentile": 0.98267,
     "eu_exploited": true,
     "euvd_id": "EUVD-2018-13296",
     "eu_exploited_since": "Apr 13, 2022, 12:00:00 AM"
@@ -4282,7 +4305,7 @@
     "cwes": [],
     "category": "Firewalls",
     "epss": 0.10892,
-    "epss_percentile": 0.96066,
+    "epss_percentile": 0.96075,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-28267",
     "eu_exploited_since": "Apr 11, 2022, 12:00:00 AM"
@@ -4326,7 +4349,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.28593,
-    "epss_percentile": 0.98213,
+    "epss_percentile": 0.98216,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7491",
     "eu_exploited_since": "Mar 28, 2022, 12:00:00 AM"
@@ -4348,7 +4371,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.0401,
-    "epss_percentile": 0.91027,
+    "epss_percentile": 0.91048,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-17025",
     "eu_exploited_since": "Mar 28, 2022, 12:00:00 AM"
@@ -4370,7 +4393,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.78157,
-    "epss_percentile": 0.99589,
+    "epss_percentile": 0.9959,
     "eu_exploited": true,
     "euvd_id": "EUVD-2022-30879",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4392,7 +4415,7 @@
     ],
     "category": "VPNs",
     "epss": 0.53585,
-    "epss_percentile": 0.99035,
+    "epss_percentile": 0.99036,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-10070",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4458,7 +4481,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04362,
-    "epss_percentile": 0.9167,
+    "epss_percentile": 0.91688,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-22049",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4481,7 +4504,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.04865,
-    "epss_percentile": 0.92425,
+    "epss_percentile": 0.92442,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-12499",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4503,7 +4526,7 @@
     ],
     "category": "VPNs",
     "epss": 0.74067,
-    "epss_percentile": 0.99497,
+    "epss_percentile": 0.99498,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-4566",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4547,7 +4570,7 @@
     ],
     "category": "VPNs",
     "epss": 0.75522,
-    "epss_percentile": 0.9953,
+    "epss_percentile": 0.99531,
     "eu_exploited": true,
     "euvd_id": "EUVD-2017-15377",
     "eu_exploited_since": "Mar 25, 2022, 12:00:00 AM"
@@ -4591,7 +4614,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.26869,
-    "epss_percentile": 0.98115,
+    "epss_percentile": 0.98118,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-26382",
     "eu_exploited_since": "Mar 15, 2022, 12:00:00 AM"
@@ -4613,7 +4636,7 @@
     ],
     "category": "VPNs",
     "epss": 0.33018,
-    "epss_percentile": 0.98427,
+    "epss_percentile": 0.9843,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-29091",
     "eu_exploited_since": "Mar 7, 2022, 12:00:00 AM"
@@ -4657,7 +4680,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03642,
-    "epss_percentile": 0.90108,
+    "epss_percentile": 0.90131,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-21890",
     "eu_exploited_since": "Jan 21, 2022, 12:00:00 AM"
@@ -4701,7 +4724,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.3067,
-    "epss_percentile": 0.98316,
+    "epss_percentile": 0.9832,
     "eu_exploited": true,
     "euvd_id": "EUVD-2018-5327",
     "eu_exploited_since": "Jan 10, 2022, 12:00:00 AM"
@@ -4723,7 +4746,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.44159,
-    "epss_percentile": 0.98809,
+    "epss_percentile": 0.98811,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-10136",
     "eu_exploited_since": "Jan 10, 2022, 12:00:00 AM"
@@ -4745,7 +4768,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.00906,
-    "epss_percentile": 0.61547,
+    "epss_percentile": 0.61598,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-31018",
     "eu_exploited_since": "Dec 10, 2021, 12:00:00 AM"
@@ -4767,7 +4790,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.99992,
-    "epss_percentile": 0.99986,
+    "epss_percentile": 0.99985,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-24723",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4833,7 +4856,7 @@
     ],
     "category": "VPNs",
     "epss": 0.30041,
-    "epss_percentile": 0.98283,
+    "epss_percentile": 0.98286,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-5046",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4855,7 +4878,7 @@
     ],
     "category": "VPNs",
     "epss": 0.97834,
-    "epss_percentile": 0.99907,
+    "epss_percentile": 0.99906,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-29070",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4877,7 +4900,7 @@
     ],
     "category": "VPNs",
     "epss": 0.63861,
-    "epss_percentile": 0.99253,
+    "epss_percentile": 0.99254,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-29072",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4899,7 +4922,7 @@
     ],
     "category": "VPNs",
     "epss": 0.47554,
-    "epss_percentile": 0.98895,
+    "epss_percentile": 0.98898,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-29073",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4941,7 +4964,7 @@
     "cwes": [],
     "category": "VPNs",
     "epss": 0.08091,
-    "epss_percentile": 0.95046,
+    "epss_percentile": 0.95057,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-3304",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4963,7 +4986,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.18566,
-    "epss_percentile": 0.97386,
+    "epss_percentile": 0.9739,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-15166",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -4986,7 +5009,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.45379,
-    "epss_percentile": 0.98842,
+    "epss_percentile": 0.98844,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-5095",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5052,7 +5075,7 @@
     ],
     "category": "Remote management",
     "epss": 0.85735,
-    "epss_percentile": 0.9973,
+    "epss_percentile": 0.99731,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-17056",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5074,7 +5097,7 @@
     ],
     "category": "VPNs",
     "epss": 0.88819,
-    "epss_percentile": 0.99781,
+    "epss_percentile": 0.99782,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-10025",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5118,7 +5141,7 @@
     ],
     "category": "VPNs",
     "epss": 0.14146,
-    "epss_percentile": 0.96738,
+    "epss_percentile": 0.96744,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-10032",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5140,7 +5163,7 @@
     ],
     "category": "VPNs",
     "epss": 0.41284,
-    "epss_percentile": 0.98726,
+    "epss_percentile": 0.98728,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-10026",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5184,7 +5207,7 @@
     ],
     "category": "VPNs",
     "epss": 0.22915,
-    "epss_percentile": 0.97837,
+    "epss_percentile": 0.9784,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-10031",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5272,7 +5295,7 @@
     ],
     "category": "Remote management",
     "epss": 0.9116,
-    "epss_percentile": 0.99811,
+    "epss_percentile": 0.99812,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-21854",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5294,7 +5317,7 @@
     ],
     "category": "Remote management",
     "epss": 0.03674,
-    "epss_percentile": 0.90198,
+    "epss_percentile": 0.90221,
     "eu_exploited": true,
     "euvd_id": "EUVD-2016-4668",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5316,7 +5339,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.8878,
-    "epss_percentile": 0.9978,
+    "epss_percentile": 0.99781,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7484",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5360,7 +5383,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.16639,
-    "epss_percentile": 0.97159,
+    "epss_percentile": 0.97164,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7485",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5382,7 +5405,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.51689,
-    "epss_percentile": 0.98993,
+    "epss_percentile": 0.98995,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7486",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5404,7 +5427,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.40038,
-    "epss_percentile": 0.9869,
+    "epss_percentile": 0.98693,
     "eu_exploited": true,
     "euvd_id": "EUVD-2021-7479",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5426,7 +5449,7 @@
     ],
     "category": "Firewalls",
     "epss": 0.43062,
-    "epss_percentile": 0.98776,
+    "epss_percentile": 0.98778,
     "eu_exploited": true,
     "euvd_id": "EUVD-2020-4584",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
@@ -5448,7 +5471,7 @@
     ],
     "category": "Remote management",
     "epss": 0.04707,
-    "epss_percentile": 0.9221,
+    "epss_percentile": 0.92229,
     "eu_exploited": true,
     "euvd_id": "EUVD-2019-8642",
     "eu_exploited_since": "Nov 3, 2021, 12:00:00 AM"
