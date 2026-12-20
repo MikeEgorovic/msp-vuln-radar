@@ -6,7 +6,7 @@
     "product": "Multiple Firewalls",
     "category": "Firewalls",
     "added": "2026-12-16",
-    "epss": 0.99832,
+    "epss": 0.99784,
     "ransomware": "Unknown",
     "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
     "source": "CISA + EU",
@@ -18,6 +18,26 @@
       "eu_only": 0
     },
     "score": 80
+  },
+  {
+    "cveID": "CVE-2026-142383",
+    "euvd_id": "EUVD-2026-152097",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": 0.75921,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 27,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 72
   },
   {
     "cveID": "CVE-2026-0257",
@@ -160,21 +180,21 @@
     "score": 67
   },
   {
-    "cveID": "CVE-2026-142383",
-    "euvd_id": "EUVD-2026-152097",
-    "vendor": "Fortinet",
-    "product": "FortiWeb",
+    "cveID": "CVE-2026-15410",
+    "euvd_id": "EUVD-2026-44410",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
     "category": "Firewalls",
-    "added": "2026-12-16",
-    "epss": 0.58129,
-    "ransomware": "Unknown",
-    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "added": "2026-07-14",
+    "epss": 0.87024,
+    "ransomware": "Known",
+    "description": "SonicWall SMA1000 Appliances contain a code injection vulnerability which in specific conditions could potentially enable a remote authenticated attacker as administrator to execute arbitrary OS commands.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 20,
-      "recency": 30,
+      "epss": 30,
+      "recency": 10,
       "category": 15,
-      "ransomware": 0,
+      "ransomware": 10,
       "eu_only": 0
     },
     "score": 65
@@ -198,26 +218,6 @@
       "eu_only": 0
     },
     "score": 65
-  },
-  {
-    "cveID": "CVE-2026-15410",
-    "euvd_id": "EUVD-2026-44410",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "category": "Firewalls",
-    "added": "2026-07-14",
-    "epss": 0.83314,
-    "ransomware": "Known",
-    "description": "SonicWall SMA1000 Appliances contain a code injection vulnerability which in specific conditions could potentially enable a remote authenticated attacker as administrator to execute arbitrary OS commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 29,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 10,
-      "eu_only": 0
-    },
-    "score": 64
   },
   {
     "cveID": "CVE-2026-104935",
@@ -426,7 +426,7 @@
     "product": "NetScaler",
     "category": "VPNs",
     "added": "2026-09-27",
-    "epss": 0.83116,
+    "epss": 0.84134,
     "ransomware": "Unknown",
     "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
     "source": "CISA + EU",
@@ -1860,6 +1860,26 @@
     "score": 50
   },
   {
+    "cveID": "CVE-2026-147577",
+    "euvd_id": "EUVD-2026-152089",
+    "vendor": "Fortinet",
+    "product": "FortiAnalyzer and FortiManager",
+    "category": "Firewalls",
+    "added": "2026-12-10",
+    "epss": 0.10608,
+    "ransomware": "Unknown",
+    "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 4,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 49
+  },
+  {
     "cveID": "CVE-2025-34028",
     "euvd_id": "EUVD-2025-12275",
     "vendor": "Commvault",
@@ -2000,6 +2020,26 @@
     "score": 48
   },
   {
+    "cveID": "CVE-2025-9242",
+    "euvd_id": "EUVD-2025-29699",
+    "vendor": "WatchGuard",
+    "product": "Firebox",
+    "category": "Firewalls",
+    "added": "2025-11-12",
+    "epss": 0.93537,
+    "ransomware": "Unknown",
+    "description": "WatchGuard Firebox contains an out-of-bounds write vulnerability in the OS iked process that may allow a remote unauthenticated attacker to execute arbitrary code.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 33,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 48
+  },
+  {
     "cveID": "CVE-2024-28987",
     "euvd_id": "EUVD-2024-26049",
     "vendor": "SolarWinds",
@@ -2106,7 +2146,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-12-10",
-    "epss": 0.04324,
+    "epss": 0.04342,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
     "source": "CISA + EU",
@@ -2169,26 +2209,6 @@
     "epss": 0.91999,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains a relative path traversal vulnerability that may allow an unauthenticated attacker to execute administrative commands on the system via crafted HTTP or HTTPS requests.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 32,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 47
-  },
-  {
-    "cveID": "CVE-2025-9242",
-    "euvd_id": "EUVD-2025-29699",
-    "vendor": "WatchGuard",
-    "product": "Firebox",
-    "category": "Firewalls",
-    "added": "2025-11-12",
-    "epss": 0.91724,
-    "ransomware": "Unknown",
-    "description": "WatchGuard Firebox contains an out-of-bounds write vulnerability in the OS iked process that may allow a remote unauthenticated attacker to execute arbitrary code.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 32,
@@ -2280,13 +2300,33 @@
     "score": 47
   },
   {
+    "cveID": "CVE-2026-152079",
+    "euvd_id": "EUVD-2026-159858",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "category": "Backup",
+    "added": "2026-12-18",
+    "epss": 0.03502,
+    "ransomware": "Unknown",
+    "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 46
+  },
+  {
     "cveID": "CVE-2026-151754",
     "euvd_id": "EUVD-2026-158841",
     "vendor": "Barracuda Networks",
     "product": "Email Security Gateway (ESG)",
     "category": "Firewalls",
     "added": "2026-12-17",
-    "epss": 0.02296,
+    "epss": 0.02784,
     "ransomware": "Unknown",
     "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
     "source": "CISA + EU",
@@ -2329,26 +2369,6 @@
     "epss": 0.0163,
     "ransomware": "Unknown",
     "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
-    "cveID": "CVE-2026-147577",
-    "euvd_id": "EUVD-2026-152089",
-    "vendor": "Fortinet",
-    "product": "FortiAnalyzer and FortiManager",
-    "category": "Firewalls",
-    "added": "2026-12-10",
-    "epss": 0.04002,
-    "ransomware": "Unknown",
-    "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
@@ -2486,7 +2506,7 @@
     "product": "Acronis Backup",
     "category": "Backup",
     "added": "2026-12-18",
-    "epss": 0.0014,
+    "epss": 0.00801,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
     "source": "CISA + EU",
@@ -2495,46 +2515,6 @@
       "recency": 30,
       "category": 15,
       "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 45
-  },
-  {
-    "cveID": "CVE-2026-152079",
-    "euvd_id": "EUVD-2026-159858",
-    "vendor": "Acronis",
-    "product": "Acronis Backup",
-    "category": "Backup",
-    "added": "2026-12-18",
-    "epss": 0.00818,
-    "ransomware": "Unknown",
-    "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 0,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 45
-  },
-  {
-    "cveID": "CVE-2025-14733",
-    "euvd_id": "EUVD-2025-204437",
-    "vendor": "WatchGuard",
-    "product": "Firebox",
-    "category": "Firewalls",
-    "added": "2025-12-19",
-    "epss": 0.29517,
-    "ransomware": "Known",
-    "description": "WatchGuard Fireware OS iked process contains an out of bounds write vulnerability in the OS iked process. This vulnerability may allow a remote unauthenticated attacker to execute arbitrary code and affects both the mobile user VPN with IKEv2 and the branch office VPN using IKEv2 when configured with a dynamic gateway peer.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 10,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 10,
       "eu_only": 0
     },
     "score": 45
@@ -3495,6 +3475,26 @@
       "recency": 10,
       "category": 15,
       "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 35
+  },
+  {
+    "cveID": "CVE-2025-14733",
+    "euvd_id": "EUVD-2025-204437",
+    "vendor": "WatchGuard",
+    "product": "Firebox",
+    "category": "Firewalls",
+    "added": "2025-12-19",
+    "epss": 0.29517,
+    "ransomware": "Known",
+    "description": "WatchGuard Fireware OS iked process contains an out of bounds write vulnerability in the OS iked process. This vulnerability may allow a remote unauthenticated attacker to execute arbitrary code and affects both the mobile user VPN with IKEv2 and the branch office VPN using IKEv2 when configured with a dynamic gateway peer.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 10,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 10,
       "eu_only": 0
     },
     "score": 35
