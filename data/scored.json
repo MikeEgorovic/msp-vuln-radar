@@ -6,7 +6,7 @@
     "product": "Multiple Firewalls",
     "category": "Firewalls",
     "added": "2026-12-16",
-    "epss": 0.99784,
+    "epss": 0.99844,
     "ransomware": "Unknown",
     "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
     "source": "CISA + EU",
@@ -2506,7 +2506,7 @@
     "product": "Acronis Backup",
     "category": "Backup",
     "added": "2026-12-18",
-    "epss": 0.00801,
+    "epss": 0.01124,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
     "source": "CISA + EU",
@@ -3340,26 +3340,6 @@
     "score": 36
   },
   {
-    "cveID": "CVE-2026-7273",
-    "euvd_id": "EUVD-2026-37030",
-    "vendor": "Zyxel",
-    "product": "GS1900 Series Switches",
-    "category": "Firewalls",
-    "added": "2026-09-21",
-    "epss": 0.0148,
-    "ransomware": "Unknown",
-    "description": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 36
-  },
-  {
     "cveID": "CVE-2015-7755",
     "euvd_id": "EUVD-2015-7655",
     "vendor": "Juniper",
@@ -4098,6 +4078,26 @@
       "eu_only": 0
     },
     "score": 27
+  },
+  {
+    "cveID": "CVE-2026-7273",
+    "euvd_id": "EUVD-2026-37030",
+    "vendor": "Zyxel",
+    "product": "GS1900 Series Switches",
+    "category": "Firewalls",
+    "added": "2026-09-21",
+    "epss": 0.0148,
+    "ransomware": "Unknown",
+    "description": "Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 26
   },
   {
     "cveID": "CVE-2025-25249",
@@ -5006,7 +5006,7 @@
     "product": "Application Delivery Controller (ADC) and Gateway",
     "category": "VPNs",
     "added": "2022-12-13",
-    "epss": 0.08347,
+    "epss": 0.08415,
     "ransomware": "Unknown",
     "description": "Citrix Application Delivery Controller (ADC) and Gateway, when configured with SAML SP or IdP configuration, contain an authentication bypass vulnerability that allows an attacker to execute code as administrator.",
     "source": "CISA + EU",
