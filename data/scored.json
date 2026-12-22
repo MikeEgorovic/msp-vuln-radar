@@ -140,26 +140,6 @@
     "score": 68
   },
   {
-    "cveID": "CVE-2026-93616",
-    "euvd_id": "EUVD-2026-84375",
-    "vendor": "Check Point",
-    "product": "Multiple Products",
-    "category": "Firewalls",
-    "added": "2026-09-22",
-    "epss": 0.91605,
-    "ransomware": "Unknown",
-    "description": "Check Point Security Management Server, Multi-Domain Security Management Server, Log Server, Multi-Domain Log Server, and SmartEvent contain a path traversal vulnerability that allows an unauthenticated attacker to upload and execute arbitrary scripts.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 32,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 67
-  },
-  {
     "cveID": "CVE-2026-15409",
     "euvd_id": "EUVD-2026-44404",
     "vendor": "SonicWall",
@@ -714,6 +694,26 @@
       "epss": 27,
       "recency": 20,
       "category": 10,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 57
+  },
+  {
+    "cveID": "CVE-2026-93616",
+    "euvd_id": "EUVD-2026-84375",
+    "vendor": "Check Point",
+    "product": "Multiple Products",
+    "category": "Firewalls",
+    "added": "2026-09-22",
+    "epss": 0.91605,
+    "ransomware": "Unknown",
+    "description": "Check Point Security Management Server, Multi-Domain Security Management Server, Log Server, Multi-Domain Log Server, and SmartEvent contain a path traversal vulnerability that allows an unauthenticated attacker to upload and execute arbitrary scripts.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 32,
+      "recency": 10,
+      "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -1518,26 +1518,6 @@
       "eu_only": 0
     },
     "score": 51
-  },
-  {
-    "cveID": "CVE-2026-85102",
-    "euvd_id": "EUVD-2026-75009",
-    "vendor": "Check Point",
-    "product": "Multiple Products",
-    "category": "Firewalls",
-    "added": "2026-09-22",
-    "epss": 0.43286,
-    "ransomware": "Unknown",
-    "description": "Check Point Security Gateway and Check Point Spark Firewall using Site to Site VPN or Remote Access VPN contain an improper certificate validation vulnerability which could allow an unauthenticated remote attacker to execute arbitrary code on the Gateway.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 15,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 50
   },
   {
     "cveID": "CVE-2026-20316",
@@ -2998,6 +2978,26 @@
       "eu_only": 0
     },
     "score": 41
+  },
+  {
+    "cveID": "CVE-2026-85102",
+    "euvd_id": "EUVD-2026-75009",
+    "vendor": "Check Point",
+    "product": "Multiple Products",
+    "category": "Firewalls",
+    "added": "2026-09-22",
+    "epss": 0.43286,
+    "ransomware": "Unknown",
+    "description": "Check Point Security Gateway and Check Point Spark Firewall using Site to Site VPN or Remote Access VPN contain an improper certificate validation vulnerability which could allow an unauthenticated remote attacker to execute arbitrary code on the Gateway.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 15,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 40
   },
   {
     "cveID": "CVE-2026-18556",
