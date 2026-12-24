@@ -2186,7 +2186,7 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2025-11-14",
-    "epss": 0.91999,
+    "epss": 0.9241,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains a relative path traversal vulnerability that may allow an unauthenticated attacker to execute administrative commands on the system via crafted HTTP or HTTPS requests.",
     "source": "CISA + EU",
@@ -2349,26 +2349,6 @@
     "epss": 0.0163,
     "ransomware": "Unknown",
     "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
-    "cveID": "CVE-2026-134624",
-    "euvd_id": "EUVD-2026-132805",
-    "vendor": "N-able",
-    "product": "MailAssure",
-    "category": "Remote management",
-    "added": "2026-11-23",
-    "epss": 0.0186,
-    "ransomware": "Unknown",
-    "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
@@ -3026,7 +3006,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-05-06",
-    "epss": 0.43259,
+    "epss": 0.41528,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
     "source": "CISA + EU",
@@ -3226,7 +3206,7 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2025-11-18",
-    "epss": 0.62453,
+    "epss": 0.62755,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains an OS command Injection vulnerability that may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands.",
     "source": "CISA + EU",
@@ -3298,6 +3278,26 @@
       "eu_only": 0
     },
     "score": 37
+  },
+  {
+    "cveID": "CVE-2026-134624",
+    "euvd_id": "EUVD-2026-132805",
+    "vendor": "N-able",
+    "product": "MailAssure",
+    "category": "Remote management",
+    "added": "2026-11-23",
+    "epss": 0.0186,
+    "ransomware": "Unknown",
+    "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 20,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 36
   },
   {
     "cveID": "CVE-2026-123039",
