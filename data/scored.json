@@ -26,18 +26,18 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2026-12-16",
-    "epss": 0.75921,
+    "epss": 0.71915,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 27,
+      "epss": 25,
       "recency": 30,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
-    "score": 72
+    "score": 70
   },
   {
     "cveID": "CVE-2026-0257",
@@ -906,7 +906,7 @@
     "product": "NetScaler ADC and Gateway",
     "category": "VPNs",
     "added": "2025-07-10",
-    "epss": 0.99922,
+    "epss": 0.99939,
     "ransomware": "Known",
     "description": "Citrix NetScaler ADC and Gateway contain an out-of-bounds read vulnerability due to insufficient input validation. This vulnerability can lead to memory overread when the NetScaler is configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server.",
     "source": "CISA + EU",
@@ -1566,7 +1566,7 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2025-07-18",
-    "epss": 0.99901,
+    "epss": 0.99905,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains a SQL injection vulnerability that may allow an unauthenticated attacker to execute unauthorized SQL code or commands via crafted HTTP or HTTPs requests.",
     "source": "CISA + EU",
@@ -3686,7 +3686,7 @@
     "product": "Endpoint Manager Mobile (EPMM)",
     "category": "VPNs",
     "added": "2026-05-07",
-    "epss": 0.34963,
+    "epss": 0.35606,
     "ransomware": "Unknown",
     "description": "Ivanti Endpoint Manager Mobile (EPMM) contains an improper input validation vulnerability that allows a remotely authenticated user with administrative access to achieve remote code execution.",
     "source": "CISA + EU",
