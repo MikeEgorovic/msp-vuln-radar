@@ -106,7 +106,7 @@
     "product": "Web Help Desk",
     "category": "Remote management",
     "added": "2026-03-09",
-    "epss": 0.9564,
+    "epss": 0.9527,
     "ransomware": "Known",
     "description": "SolarWinds Web Help Desk contain a deserialization of untrusted data vulnerability in AjaxProxy that could allow an attacker to run commands on the host machine.",
     "source": "CISA + EU",
@@ -1520,6 +1520,26 @@
     "score": 51
   },
   {
+    "cveID": "CVE-2026-131524",
+    "euvd_id": "EUVD-2026-158613",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "category": "Firewalls",
+    "added": "2026-12-16",
+    "epss": 0.15465,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 5,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 50
+  },
+  {
     "cveID": "CVE-2026-20316",
     "euvd_id": "EUVD-2026-50404",
     "vendor": "Cisco",
@@ -1980,15 +2000,15 @@
     "score": 49
   },
   {
-    "cveID": "CVE-2026-131524",
-    "euvd_id": "EUVD-2026-158613",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "cveID": "CVE-2026-151754",
+    "euvd_id": "EUVD-2026-158841",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
     "category": "Firewalls",
-    "added": "2026-12-16",
-    "epss": 0.09849,
+    "added": "2026-12-17",
+    "epss": 0.07256,
     "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 3,
@@ -2289,26 +2309,6 @@
     "epss": 0.03462,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
-  },
-  {
-    "cveID": "CVE-2026-151754",
-    "euvd_id": "EUVD-2026-158841",
-    "vendor": "Barracuda Networks",
-    "product": "Email Security Gateway (ESG)",
-    "category": "Firewalls",
-    "added": "2026-12-17",
-    "epss": 0.02784,
-    "ransomware": "Unknown",
-    "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
