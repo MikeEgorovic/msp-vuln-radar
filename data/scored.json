@@ -26,18 +26,18 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2026-12-16",
-    "epss": 0.71915,
+    "epss": 0.78185,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 25,
+      "epss": 27,
       "recency": 30,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
-    "score": 70
+    "score": 72
   },
   {
     "cveID": "CVE-2026-0257",
@@ -46,7 +46,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-05-29",
-    "epss": 0.96119,
+    "epss": 0.96449,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
     "source": "CISA + EU",
@@ -86,7 +86,7 @@
     "product": "Secure Firewall Management Center (FMC)",
     "category": "Firewalls",
     "added": "2026-03-19",
-    "epss": 0.94544,
+    "epss": 0.94813,
     "ransomware": "Known",
     "description": "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management contain a deserialization of untrusted data vulnerability in the web-based management interface that could allow an unauthenticated, remote attacker to execute arbitrary Java code as root on an affected device.",
     "source": "CISA + EU",
@@ -126,7 +126,7 @@
     "product": "Remote Support (RS) and Privileged Remote Access (PRA)",
     "category": "Remote management",
     "added": "2026-02-13",
-    "epss": 0.94482,
+    "epss": 0.94057,
     "ransomware": "Known",
     "description": "BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA)contain an OS command injection vulnerability. Successful exploitation could allow an unauthenticated remote attacker to execute operating system commands in the context of the site user. Successful exploitation requires no authentication or user interaction and may lead to system compromise, including unauthorized access, data exfiltration, and service disruption.",
     "source": "CISA + EU",
@@ -226,18 +226,18 @@
     "product": "Barracuda Email Security Gateway (ESG)",
     "category": "Firewalls",
     "added": "2026-11-10",
-    "epss": 0.77091,
+    "epss": 0.73397,
     "ransomware": "Unknown",
     "description": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance\u2019s global configuration. This vulnerability can be chained with CVE-2026-111560.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 27,
+      "epss": 26,
       "recency": 20,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
-    "score": 62
+    "score": 61
   },
   {
     "cveID": "CVE-2024-0012",
@@ -246,7 +246,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2024-11-18",
-    "epss": 0.99836,
+    "epss": 0.99835,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
     "source": "CISA + EU",
@@ -400,26 +400,6 @@
     "score": 60
   },
   {
-    "cveID": "CVE-2026-88771",
-    "euvd_id": "EUVD-2026-87958",
-    "vendor": "Citrix",
-    "product": "NetScaler",
-    "category": "VPNs",
-    "added": "2026-09-27",
-    "epss": 0.84134,
-    "ransomware": "Unknown",
-    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 29,
-      "recency": 20,
-      "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 59
-  },
-  {
     "cveID": "CVE-2026-21643",
     "euvd_id": "EUVD-2026-5681",
     "vendor": "Fortinet",
@@ -466,7 +446,7 @@
     "product": "FortiOS and FortiProxy",
     "category": "Firewalls",
     "added": "2025-01-14",
-    "epss": 0.95938,
+    "epss": 0.96099,
     "ransomware": "Known",
     "description": "Fortinet FortiOS and FortiProxy contain an authentication bypass vulnerability that may allow an unauthenticated, remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
     "source": "CISA + EU",
@@ -486,7 +466,7 @@
     "product": "Backup & Replication",
     "category": "Backup",
     "added": "2024-10-17",
-    "epss": 0.97834,
+    "epss": 0.97938,
     "ransomware": "Known",
     "description": "Veeam Backup and Replication contains a deserialization vulnerability allowing an unauthenticated user to perform remote code execution.",
     "source": "CISA + EU",
@@ -546,7 +526,7 @@
     "product": "Multiple Products",
     "category": "Firewalls",
     "added": "2026-11-10",
-    "epss": 0.66465,
+    "epss": 0.6632,
     "ransomware": "Unknown",
     "description": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
     "source": "CISA + EU",
@@ -626,7 +606,7 @@
     "product": "FortiClient EMS",
     "category": "Firewalls",
     "added": "2026-04-06",
-    "epss": 0.94085,
+    "epss": 0.94843,
     "ransomware": "Unknown",
     "description": "Fortinet FortiClient EMS contains an improper access control vulnerability that may allow an unauthenticated attacker to execute unauthorized code or commands via crafted requests.",
     "source": "CISA + EU",
@@ -666,7 +646,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2024-11-18",
-    "epss": 0.93767,
+    "epss": 0.93751,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
     "source": "CISA + EU",
@@ -678,26 +658,6 @@
       "eu_only": 0
     },
     "score": 58
-  },
-  {
-    "cveID": "CVE-2026-88772",
-    "euvd_id": "EUVD-2026-87959",
-    "vendor": "Citrix",
-    "product": "NetScaler",
-    "category": "VPNs",
-    "added": "2026-09-27",
-    "epss": 0.76566,
-    "ransomware": "Unknown",
-    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 27,
-      "recency": 20,
-      "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 57
   },
   {
     "cveID": "CVE-2026-93616",
@@ -746,7 +706,7 @@
     "product": "Remote Support",
     "category": "Remote management",
     "added": "2026-10-16",
-    "epss": 0.60662,
+    "epss": 0.59409,
     "ransomware": "Unknown",
     "description": "BeyondTrust Remote Support contains an authentication bypass by spoofing vulnerability that could allow a remote attacker to perform file operations on the appliance.",
     "source": "CISA + EU",
@@ -906,7 +866,7 @@
     "product": "NetScaler ADC and Gateway",
     "category": "VPNs",
     "added": "2025-07-10",
-    "epss": 0.99939,
+    "epss": 0.99922,
     "ransomware": "Known",
     "description": "Citrix NetScaler ADC and Gateway contain an out-of-bounds read vulnerability due to insufficient input validation. This vulnerability can lead to memory overread when the NetScaler is configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server.",
     "source": "CISA + EU",
@@ -946,7 +906,7 @@
     "product": "Connect Secure, Policy Secure, and ZTA Gateways",
     "category": "VPNs",
     "added": "2025-01-08",
-    "epss": 0.9998,
+    "epss": 0.99984,
     "ransomware": "Known",
     "description": "Ivanti Connect Secure, Policy Secure, and ZTA Gateways contain a stack-based buffer overflow which can lead to unauthenticated remote code execution.",
     "source": "CISA + EU",
@@ -1346,29 +1306,9 @@
     "product": "SMA1000 Appliances",
     "category": "Firewalls",
     "added": "2026-09-02",
-    "epss": 0.78749,
+    "epss": 0.81101,
     "ransomware": "Unknown",
     "description": "SonicWall SMA1000 Appliances contains a server-side request forgery vulnerability that could allow a remote unauthenticated attacker to gain unauthorized access to sensitive functionality and perform unauthorized operations.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 28,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 53
-  },
-  {
-    "cveID": "CVE-2026-16232",
-    "euvd_id": "EUVD-2026-47700",
-    "vendor": "Check Point",
-    "product": "SmartConsole",
-    "category": "Firewalls",
-    "added": "2026-07-22",
-    "epss": 0.79685,
-    "ransomware": "Unknown",
-    "description": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 28,
@@ -1433,6 +1373,26 @@
     "score_parts": {
       "epss": 17,
       "recency": 20,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 52
+  },
+  {
+    "cveID": "CVE-2026-16232",
+    "euvd_id": "EUVD-2026-47700",
+    "vendor": "Check Point",
+    "product": "SmartConsole",
+    "category": "Firewalls",
+    "added": "2026-07-22",
+    "epss": 0.78504,
+    "ransomware": "Unknown",
+    "description": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 27,
+      "recency": 10,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
@@ -1506,7 +1466,7 @@
     "product": "Pulse Connect Secure",
     "category": "VPNs",
     "added": "2021-11-03",
-    "epss": 0.88819,
+    "epss": 0.89613,
     "ransomware": "Known",
     "description": "Ivanti Pulse Connect Secure contains a use-after-free vulnerability that allow a remote, unauthenticated attacker to execute code via license services.",
     "source": "CISA + EU",
@@ -1533,6 +1493,26 @@
     "score_parts": {
       "epss": 5,
       "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 50
+  },
+  {
+    "cveID": "CVE-2026-83549",
+    "euvd_id": "EUVD-2026-69707",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "category": "Firewalls",
+    "added": "2026-09-02",
+    "epss": 0.70344,
+    "ransomware": "Unknown",
+    "description": "SonicWall SMA1000 Appliances contains an OS command injection vulnerability that could enable a remote authenticated attacker as administrator to execute arbitrary OS commands, resulting in remote code execution.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 25,
+      "recency": 10,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
@@ -1606,7 +1586,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2025-02-18",
-    "epss": 0.99146,
+    "epss": 0.9936,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in its management web interface. This vulnerability allows an unauthenticated attacker with network access to the management web interface to bypass the authentication normally required and invoke certain PHP scripts.",
     "source": "CISA + EU",
@@ -1820,6 +1800,26 @@
     "score": 50
   },
   {
+    "cveID": "CVE-2019-1579",
+    "euvd_id": "EUVD-2019-10136",
+    "vendor": "Palo Alto Networks",
+    "product": "PAN-OS",
+    "category": "Firewalls",
+    "added": "2022-01-10",
+    "epss": 0.70269,
+    "ransomware": "Known",
+    "description": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 25,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 50
+  },
+  {
     "cveID": "CVE-2020-3452",
     "euvd_id": "EUVD-2020-24723",
     "vendor": "Cisco",
@@ -1860,13 +1860,33 @@
     "score": 50
   },
   {
+    "cveID": "CVE-2020-10148",
+    "euvd_id": "EUVD-2020-2611",
+    "vendor": "SolarWinds",
+    "product": "Orion",
+    "category": "Remote management",
+    "added": "2021-11-03",
+    "epss": 0.99808,
+    "ransomware": "Unknown",
+    "description": "SolarWinds Orion API contains an authentication bypass vulnerability that could allow a remote attacker to execute API commands.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 35,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 50
+  },
+  {
     "cveID": "CVE-2026-147577",
     "euvd_id": "EUVD-2026-152089",
     "vendor": "Fortinet",
     "product": "FortiAnalyzer and FortiManager",
     "category": "Firewalls",
     "added": "2026-12-10",
-    "epss": 0.10608,
+    "epss": 0.12421,
     "ransomware": "Unknown",
     "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
     "source": "CISA + EU",
@@ -1874,6 +1894,26 @@
       "epss": 4,
       "recency": 30,
       "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 49
+  },
+  {
+    "cveID": "CVE-2026-88771",
+    "euvd_id": "EUVD-2026-87958",
+    "vendor": "Citrix",
+    "product": "NetScaler",
+    "category": "VPNs",
+    "added": "2026-09-27",
+    "epss": 0.83116,
+    "ransomware": "Unknown",
+    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 29,
+      "recency": 10,
+      "category": 10,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -1946,7 +1986,7 @@
     "product": "FortiManager",
     "category": "Firewalls",
     "added": "2024-10-23",
-    "epss": 0.95764,
+    "epss": 0.96317,
     "ransomware": "Unknown",
     "description": "Fortinet FortiManager contains a missing authentication vulnerability in the fgfmd daemon that allows a remote, unauthenticated attacker to execute arbitrary code or commands via specially crafted requests.",
     "source": "CISA + EU",
@@ -2014,6 +2054,26 @@
       "epss": 3,
       "recency": 30,
       "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 48
+  },
+  {
+    "cveID": "CVE-2026-88772",
+    "euvd_id": "EUVD-2026-87959",
+    "vendor": "Citrix",
+    "product": "NetScaler",
+    "category": "VPNs",
+    "added": "2026-09-27",
+    "epss": 0.80799,
+    "ransomware": "Unknown",
+    "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow for remote code execution or denial of service",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 28,
+      "recency": 10,
+      "category": 10,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -2146,7 +2206,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-12-10",
-    "epss": 0.04342,
+    "epss": 0.05104,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
     "source": "CISA + EU",
@@ -2173,26 +2233,6 @@
     "score_parts": {
       "epss": 2,
       "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 47
-  },
-  {
-    "cveID": "CVE-2026-83549",
-    "euvd_id": "EUVD-2026-69707",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "category": "Firewalls",
-    "added": "2026-09-02",
-    "epss": 0.63099,
-    "ransomware": "Unknown",
-    "description": "SonicWall SMA1000 Appliances contains an OS command injection vulnerability that could enable a remote authenticated attacker as administrator to execute arbitrary OS commands, resulting in remote code execution.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 22,
-      "recency": 10,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
@@ -2260,26 +2300,6 @@
     "score": 47
   },
   {
-    "cveID": "CVE-2020-10148",
-    "euvd_id": "EUVD-2020-2611",
-    "vendor": "SolarWinds",
-    "product": "Orion",
-    "category": "Remote management",
-    "added": "2021-11-03",
-    "epss": 0.9198,
-    "ransomware": "Unknown",
-    "description": "SolarWinds Orion API contains an authentication bypass vulnerability that could allow a remote attacker to execute API commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 32,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 47
-  },
-  {
     "cveID": "CVE-2020-29583",
     "euvd_id": "EUVD-2020-21944",
     "vendor": "Zyxel",
@@ -2306,7 +2326,7 @@
     "product": "Acronis Backup",
     "category": "Backup",
     "added": "2026-12-18",
-    "epss": 0.03462,
+    "epss": 0.03171,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
     "source": "CISA + EU",
@@ -2466,7 +2486,7 @@
     "product": "Acronis Backup",
     "category": "Backup",
     "added": "2026-12-18",
-    "epss": 0.01,
+    "epss": 0.00916,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
     "source": "CISA + EU",
@@ -2626,7 +2646,7 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2026-01-27",
-    "epss": 0.2738,
+    "epss": 0.2802,
     "ransomware": "Unknown",
     "description": "An improper verification of cryptographic signature vulnerability in Fortinet FortiWeb 8.0.0, FortiWeb 7.6.0 through 7.6.4, FortiWeb 7.4.0 through 7.4.9 may allow an unauthenticated attacker to bypass the FortiCloud SSO login authentication via a crafted SAML response message.",
     "source": "EU only",
@@ -2638,6 +2658,26 @@
       "eu_only": 10
     },
     "score": 45
+  },
+  {
+    "cveID": "CVE-2026-18577",
+    "euvd_id": "EUVD-2026-52010",
+    "vendor": "N-able",
+    "product": "N-central",
+    "category": "Remote management",
+    "added": "2026-08-03",
+    "epss": 0.54068,
+    "ransomware": "Unknown",
+    "description": "N-able N-central contains an authentication bypass using an alternate path or channel allows for authentication bypass and account takeover in N-central. This vulnerability is the result of an incomplete patch for CVE-2026-18556.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 19,
+      "recency": 10,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 44
   },
   {
     "cveID": "CVE-2023-36847",
@@ -2780,26 +2820,6 @@
     "score": 43
   },
   {
-    "cveID": "CVE-2026-18577",
-    "euvd_id": "EUVD-2026-52010",
-    "vendor": "N-able",
-    "product": "N-central",
-    "category": "Remote management",
-    "added": "2026-08-03",
-    "epss": 0.48385,
-    "ransomware": "Unknown",
-    "description": "N-able N-central contains an authentication bypass using an alternate path or channel allows for authentication bypass and account takeover in N-central. This vulnerability is the result of an incomplete patch for CVE-2026-18556.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 17,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 42
-  },
-  {
     "cveID": "CVE-2024-13160",
     "euvd_id": "EUVD-2024-51386",
     "vendor": "Ivanti",
@@ -2940,6 +2960,26 @@
     "score": 41
   },
   {
+    "cveID": "CVE-2024-40766",
+    "euvd_id": "EUVD-2024-38613",
+    "vendor": "SonicWall",
+    "product": "SonicOS",
+    "category": "Firewalls",
+    "added": "2024-09-09",
+    "epss": 0.45335,
+    "ransomware": "Known",
+    "description": "SonicWall SonicOS contains an improper access control vulnerability that could lead to unauthorized resource access and, under certain conditions, may cause the firewall to crash.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 16,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 41
+  },
+  {
     "cveID": "CVE-2020-12812",
     "euvd_id": "EUVD-2020-5095",
     "vendor": "Fortinet",
@@ -3040,15 +3080,15 @@
     "score": 40
   },
   {
-    "cveID": "CVE-2025-20333",
-    "euvd_id": "EUVD-2025-31140",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+    "cveID": "CVE-2025-58034",
+    "euvd_id": "EUVD-2025-198020",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
     "category": "Firewalls",
-    "added": "2025-09-25",
-    "epss": 0.72116,
+    "added": "2025-11-18",
+    "epss": 0.70701,
     "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
+    "description": "Fortinet FortiWeb contains an OS command Injection vulnerability that may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 25,
@@ -3060,21 +3100,21 @@
     "score": 40
   },
   {
-    "cveID": "CVE-2019-1579",
-    "euvd_id": "EUVD-2019-10136",
-    "vendor": "Palo Alto Networks",
-    "product": "PAN-OS",
+    "cveID": "CVE-2025-20333",
+    "euvd_id": "EUVD-2025-31140",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
     "category": "Firewalls",
-    "added": "2022-01-10",
-    "epss": 0.44159,
-    "ransomware": "Known",
-    "description": "Remote Code Execution in PAN-OS with GlobalProtect Portal or GlobalProtect Gateway Interface enabled.",
+    "added": "2025-09-25",
+    "epss": 0.72278,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
     "source": "CISA + EU",
     "score_parts": {
-      "epss": 15,
+      "epss": 25,
       "recency": 0,
       "category": 15,
-      "ransomware": 10,
+      "ransomware": 0,
       "eu_only": 0
     },
     "score": 40
@@ -3140,13 +3180,33 @@
     "score": 39
   },
   {
+    "cveID": "CVE-2026-134624",
+    "euvd_id": "EUVD-2026-132805",
+    "vendor": "N-able",
+    "product": "MailAssure",
+    "category": "Remote management",
+    "added": "2026-11-23",
+    "epss": 0.09105,
+    "ransomware": "Unknown",
+    "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 3,
+      "recency": 20,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 38
+  },
+  {
     "cveID": "CVE-2026-19868",
     "euvd_id": "EUVD-2026-118429",
     "vendor": "SonicWall",
     "product": "SonicOS SSLVPN",
     "category": "Firewalls",
     "added": "2026-11-06",
-    "epss": 0.0804,
+    "epss": 0.0862,
     "ransomware": "Unknown",
     "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
     "source": "CISA + EU",
@@ -3180,6 +3240,26 @@
     "score": 38
   },
   {
+    "cveID": "CVE-2015-7755",
+    "euvd_id": "EUVD-2015-7655",
+    "vendor": "Juniper",
+    "product": "ScreenOS",
+    "category": "Firewalls",
+    "added": "2025-10-02",
+    "epss": 0.64723,
+    "ransomware": "Unknown",
+    "description": "Juniper ScreenOS contains an improper authentication vulnerability that could allow unauthorized remote administrative access to the device.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 23,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 38
+  },
+  {
     "cveID": "CVE-2018-13374",
     "euvd_id": "EUVD-2018-5318",
     "vendor": "Fortinet",
@@ -3198,26 +3278,6 @@
       "eu_only": 0
     },
     "score": 38
-  },
-  {
-    "cveID": "CVE-2025-58034",
-    "euvd_id": "EUVD-2025-198020",
-    "vendor": "Fortinet",
-    "product": "FortiWeb",
-    "category": "Firewalls",
-    "added": "2025-11-18",
-    "epss": 0.62755,
-    "ransomware": "Unknown",
-    "description": "Fortinet FortiWeb contains an OS command Injection vulnerability that may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 22,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 37
   },
   {
     "cveID": "CVE-2024-23113",
@@ -3280,26 +3340,6 @@
     "score": 37
   },
   {
-    "cveID": "CVE-2026-134624",
-    "euvd_id": "EUVD-2026-132805",
-    "vendor": "N-able",
-    "product": "MailAssure",
-    "category": "Remote management",
-    "added": "2026-11-23",
-    "epss": 0.0186,
-    "ransomware": "Unknown",
-    "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 36
-  },
-  {
     "cveID": "CVE-2026-123039",
     "euvd_id": "EUVD-2026-124481",
     "vendor": "Check Point",
@@ -3326,33 +3366,13 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-10-14",
-    "epss": 0.02365,
+    "epss": 0.02937,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains a code injection vulnerability that could allow an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
       "recency": 20,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 36
-  },
-  {
-    "cveID": "CVE-2015-7755",
-    "euvd_id": "EUVD-2015-7655",
-    "vendor": "Juniper",
-    "product": "ScreenOS",
-    "category": "Firewalls",
-    "added": "2025-10-02",
-    "epss": 0.614,
-    "ransomware": "Unknown",
-    "description": "Juniper ScreenOS contains an improper authentication vulnerability that could allow unauthorized remote administrative access to the device.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 21,
-      "recency": 0,
       "category": 15,
       "ransomware": 0,
       "eu_only": 0
@@ -3415,6 +3435,26 @@
       "recency": 0,
       "category": 15,
       "ransomware": 10,
+      "eu_only": 0
+    },
+    "score": 36
+  },
+  {
+    "cveID": "CVE-2020-8195",
+    "euvd_id": "EUVD-2020-29072",
+    "vendor": "Citrix",
+    "product": "Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",
+    "category": "VPNs",
+    "added": "2021-11-03",
+    "epss": 0.736,
+    "ransomware": "Unknown",
+    "description": "Citrix ADC, Citrix Gateway, and multiple Citrix SD-WAN WANOP appliance models contain an information disclosure vulnerability.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 26,
+      "recency": 0,
+      "category": 10,
+      "ransomware": 0,
       "eu_only": 0
     },
     "score": 36
@@ -3520,6 +3560,26 @@
     "score": 35
   },
   {
+    "cveID": "CVE-2026-118527",
+    "euvd_id": "EUVD-2026-115872",
+    "vendor": "Ivanti",
+    "product": "Connect Secure",
+    "category": "VPNs",
+    "added": "2026-10-30",
+    "epss": 0.10031,
+    "ransomware": "Unknown",
+    "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 4,
+      "recency": 20,
+      "category": 10,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 34
+  },
+  {
     "cveID": "CVE-2026-88779",
     "euvd_id": "EUVD-2026-92065",
     "vendor": "Citrix",
@@ -3586,7 +3646,7 @@
     "product": "Adaptive Security Appliance and Firepower Threat Defense",
     "category": "Firewalls",
     "added": "2023-09-13",
-    "epss": 0.24335,
+    "epss": 0.26623,
     "ransomware": "Known",
     "description": "Cisco Adaptive Security Appliance and Firepower Threat Defense contain an unauthorized access vulnerability that could allow an unauthenticated, remote attacker to conduct a brute force attack in an attempt to identify valid username and password combinations or establish a clientless SSL VPN session with an unauthorized user.",
     "source": "CISA + EU",
@@ -3618,46 +3678,6 @@
       "eu_only": 0
     },
     "score": 34
-  },
-  {
-    "cveID": "CVE-2026-118527",
-    "euvd_id": "EUVD-2026-115872",
-    "vendor": "Ivanti",
-    "product": "Connect Secure",
-    "category": "VPNs",
-    "added": "2026-10-30",
-    "epss": 0.07772,
-    "ransomware": "Unknown",
-    "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 3,
-      "recency": 20,
-      "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 33
-  },
-  {
-    "cveID": "CVE-2024-40766",
-    "euvd_id": "EUVD-2024-38613",
-    "vendor": "SonicWall",
-    "product": "SonicOS",
-    "category": "Firewalls",
-    "added": "2024-09-09",
-    "epss": 0.2201,
-    "ransomware": "Known",
-    "description": "SonicWall SonicOS contains an improper access control vulnerability that could lead to unauthorized resource access and, under certain conditions, may cause the firewall to crash.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 8,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 10,
-      "eu_only": 0
-    },
-    "score": 33
   },
   {
     "cveID": "CVE-2021-27878",
@@ -3709,26 +3729,6 @@
     "epss": 0.63577,
     "ransomware": "Unknown",
     "description": "Ivanti Endpoint Manager Mobile (EPMM) contains a path traversal vulnerability that enables an authenticated administrator to perform malicious file writes to the EPMM server. This vulnerability can be used in conjunction with CVE-2023-35078 to bypass authentication and ACLs restrictions (if applicable).",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 22,
-      "recency": 0,
-      "category": 10,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 32
-  },
-  {
-    "cveID": "CVE-2020-8195",
-    "euvd_id": "EUVD-2020-29072",
-    "vendor": "Citrix",
-    "product": "Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",
-    "category": "VPNs",
-    "added": "2021-11-03",
-    "epss": 0.63861,
-    "ransomware": "Unknown",
-    "description": "Citrix ADC, Citrix Gateway, and multiple Citrix SD-WAN WANOP appliance models contain an information disclosure vulnerability.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 22,
@@ -3826,7 +3826,7 @@
     "product": "N-central",
     "category": "Remote management",
     "added": "2026-09-08",
-    "epss": 0.15385,
+    "epss": 0.14855,
     "ransomware": "Unknown",
     "description": "N-able N-central contains a static code injection vulnerability that could allow for pre-authentication remote code execution.",
     "source": "CISA + EU",
@@ -4106,7 +4106,7 @@
     "product": "Multiple Products",
     "category": "Firewalls",
     "added": "2026-09-09",
-    "epss": 0.04021,
+    "epss": 0.0408,
     "ransomware": "Unknown",
     "description": "Fortinet FortiOS, FortiSwitchManager, and FortiSASE contain a heap-based buffer overflow vulnerability that allows an attacker to execute unauthorized code or commands via specially crafted packets.",
     "source": "CISA + EU",
@@ -4126,7 +4126,7 @@
     "product": "Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)",
     "category": "Firewalls",
     "added": "2026-08-11",
-    "epss": 0.02177,
+    "epss": 0.0218,
     "ransomware": "Unknown",
     "description": "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) contain a heap inspection vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
     "source": "CISA + EU",
@@ -4226,7 +4226,7 @@
     "product": "Backup",
     "category": "Backup",
     "added": "2026-09-16",
-    "epss": 0.00295,
+    "epss": 0.00329,
     "ransomware": "Unknown",
     "description": "Acronis Backup plugin for cPanel & WHM and extension for Plesk contains an incorrect default permissions vulnerability that could allow for privilege escalation.",
     "source": "CISA + EU",
@@ -4546,7 +4546,7 @@
     "product": "NetScaler",
     "category": "VPNs",
     "added": "2025-08-26",
-    "epss": 0.24346,
+    "epss": 0.26947,
     "ransomware": "Unknown",
     "description": "Citrix NetScaler ADC and NetScaler Gateway contain a memory overflow vulnerability that could allow for remote code execution and/or denial of service.",
     "source": "CISA + EU",
@@ -4640,6 +4640,26 @@
     "score": 18
   },
   {
+    "cveID": "CVE-2025-8876",
+    "euvd_id": "EUVD-2025-24822",
+    "vendor": "N-able",
+    "product": "N-central",
+    "category": "Remote management",
+    "added": "2025-08-13",
+    "epss": 0.07062,
+    "ransomware": "Unknown",
+    "description": "N-able N-central contains a command injection vulnerability via improper sanitization of user input.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 2,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 17
+  },
+  {
     "cveID": "CVE-2021-20035",
     "euvd_id": "EUVD-2021-7498",
     "vendor": "SonicWall",
@@ -4709,26 +4729,6 @@
     "epss": 0.02766,
     "ransomware": "Unknown",
     "description": "SonicWall SMA1000 contains a missing authorization vulnerability that could allow for privilege escalation appliance management console (AMC) of affected devices.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 16
-  },
-  {
-    "cveID": "CVE-2025-8876",
-    "euvd_id": "EUVD-2025-24822",
-    "vendor": "N-able",
-    "product": "N-central",
-    "category": "Remote management",
-    "added": "2025-08-13",
-    "epss": 0.04102,
-    "ransomware": "Unknown",
-    "description": "N-able N-central contains a command injection vulnerability via improper sanitization of user input.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 1,
@@ -4986,7 +4986,7 @@
     "product": "NetScaler ADC and Gateway",
     "category": "VPNs",
     "added": "2025-06-30",
-    "epss": 0.09576,
+    "epss": 0.08862,
     "ransomware": "Unknown",
     "description": "Citrix NetScaler ADC and Gateway contain a buffer overflow vulnerability leading to unintended control flow and Denial of Service. NetScaler must be configured as Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server.",
     "source": "CISA + EU",
