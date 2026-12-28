@@ -846,7 +846,7 @@
     "product": "Multiple Products",
     "category": "Firewalls",
     "added": "2026-01-27",
-    "epss": 0.86592,
+    "epss": 0.87095,
     "ransomware": "Unknown",
     "description": "Fortinet FortiAnalyzer, FortiManager, FortiOS, and FortiProxy contain an authentication bypass using an alternate path or channel that could allow an attacker with a FortiCloud account and a registered device to log into other devices registered to other accounts, if FortiCloud SSO authentication is enabled on those devices.",
     "source": "CISA + EU",
@@ -2100,6 +2100,26 @@
     "score": 48
   },
   {
+    "cveID": "CVE-2025-20362",
+    "euvd_id": "EUVD-2025-31139",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
+    "category": "Firewalls",
+    "added": "2025-09-25",
+    "epss": 0.94698,
+    "ransomware": "Unknown",
+    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a missing authorization vulnerability. This vulnerability could be chained with CVE-2025-20333.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 33,
+      "recency": 0,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 48
+  },
+  {
     "cveID": "CVE-2024-28987",
     "euvd_id": "EUVD-2024-26049",
     "vendor": "SolarWinds",
@@ -2500,15 +2520,15 @@
     "score": 45
   },
   {
-    "cveID": "CVE-2025-20362",
-    "euvd_id": "EUVD-2025-31139",
+    "cveID": "CVE-2025-20333",
+    "euvd_id": "EUVD-2025-31140",
     "vendor": "Cisco",
     "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
     "category": "Firewalls",
     "added": "2025-09-25",
-    "epss": 0.86863,
+    "epss": 0.86631,
     "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a missing authorization vulnerability. This vulnerability could be chained with CVE-2025-20333.",
+    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 30,
@@ -3086,29 +3106,9 @@
     "product": "FortiWeb",
     "category": "Firewalls",
     "added": "2025-11-18",
-    "epss": 0.70701,
+    "epss": 0.70774,
     "ransomware": "Unknown",
     "description": "Fortinet FortiWeb contains an OS command Injection vulnerability that may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests or CLI commands.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 25,
-      "recency": 0,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 40
-  },
-  {
-    "cveID": "CVE-2025-20333",
-    "euvd_id": "EUVD-2025-31140",
-    "vendor": "Cisco",
-    "product": "Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense",
-    "category": "Firewalls",
-    "added": "2025-09-25",
-    "epss": 0.72278,
-    "ransomware": "Unknown",
-    "description": "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Software VPN Web Server contain a buffer overflow vulnerability that allows for remote code execution. This vulnerability could be chained with CVE-2025-20362.",
     "source": "CISA + EU",
     "score_parts": {
       "epss": 25,
