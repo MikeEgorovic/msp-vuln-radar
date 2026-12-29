@@ -246,7 +246,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2024-11-18",
-    "epss": 0.99835,
+    "epss": 0.99836,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability in the web-based management interface for several PAN-OS products, including firewalls and VPN concentrators.",
     "source": "CISA + EU",
@@ -646,7 +646,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2024-11-18",
-    "epss": 0.93751,
+    "epss": 0.93767,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an OS command injection vulnerability that allows for privilege escalation through the web-based management interface for several PAN products, including firewalls and VPN concentrators.",
     "source": "CISA + EU",
@@ -814,6 +814,26 @@
       "epss": 35,
       "recency": 10,
       "category": 10,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 55
+  },
+  {
+    "cveID": "CVE-2025-40551",
+    "euvd_id": "EUVD-2025-206426",
+    "vendor": "SolarWinds",
+    "product": "Web Help Desk",
+    "category": "Remote management",
+    "added": "2026-02-03",
+    "epss": 0.85449,
+    "ransomware": "Unknown",
+    "description": "SolarWinds Web Help Desk contains a deserialization of untrusted data vulnerability that could lead to remote code execution, which would allow an attacker to run commands on the host machine. This could be exploited without authentication.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 30,
+      "recency": 10,
+      "category": 15,
       "ransomware": 0,
       "eu_only": 0
     },
@@ -1240,26 +1260,6 @@
     "score": 55
   },
   {
-    "cveID": "CVE-2025-40551",
-    "euvd_id": "EUVD-2025-206426",
-    "vendor": "SolarWinds",
-    "product": "Web Help Desk",
-    "category": "Remote management",
-    "added": "2026-02-03",
-    "epss": 0.84181,
-    "ransomware": "Unknown",
-    "description": "SolarWinds Web Help Desk contains a deserialization of untrusted data vulnerability that could lead to remote code execution, which would allow an attacker to run commands on the host machine. This could be exploited without authentication.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 29,
-      "recency": 10,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 54
-  },
-  {
     "cveID": "CVE-2018-13382",
     "euvd_id": "EUVD-2018-5326",
     "vendor": "Fortinet",
@@ -1446,7 +1446,7 @@
     "product": "Web Help Desk",
     "category": "Remote management",
     "added": "2026-02-12",
-    "epss": 0.73562,
+    "epss": 0.7542,
     "ransomware": "Unknown",
     "description": "SolarWinds Web Help Desk contains a security control bypass vulnerability that could allow an unauthenticated attacker to gain access to certain restricted functionality.",
     "source": "CISA + EU",
@@ -2338,6 +2338,26 @@
       "eu_only": 0
     },
     "score": 47
+  },
+  {
+    "cveID": "CVE-2026-152654",
+    "euvd_id": "EUVD-2026-160273",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "category": "Firewalls",
+    "added": "2026-12-28",
+    "epss": 0.02665,
+    "ransomware": "Unknown",
+    "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 1,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 46
   },
   {
     "cveID": "CVE-2026-152079",
