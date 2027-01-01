@@ -46,7 +46,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-05-29",
-    "epss": 0.96449,
+    "epss": 0.96956,
     "ransomware": "Known",
     "description": "Palo Alto Networks PAN-OS contains an authentication bypass vulnerability that allows attackers to bypass security restrictions and establish an unauthorized VPN connection.",
     "source": "CISA + EU",
@@ -826,7 +826,7 @@
     "product": "Web Help Desk",
     "category": "Remote management",
     "added": "2026-02-03",
-    "epss": 0.85449,
+    "epss": 0.85726,
     "ransomware": "Unknown",
     "description": "SolarWinds Web Help Desk contains a deserialization of untrusted data vulnerability that could lead to remote code execution, which would allow an attacker to run commands on the host machine. This could be exploited without authentication.",
     "source": "CISA + EU",
@@ -1886,7 +1886,7 @@
     "product": "NetScaler",
     "category": "VPNs",
     "added": "2026-09-27",
-    "epss": 0.83116,
+    "epss": 0.84134,
     "ransomware": "Unknown",
     "description": "Citrix NetScaler ADC and NetScaler Gateway contain an improper input validation vulnerability that could allow an unauthenticated attacker to execute arbitrary commands.",
     "source": "CISA + EU",
@@ -2018,6 +2018,26 @@
       "eu_only": 0
     },
     "score": 49
+  },
+  {
+    "cveID": "CVE-2026-152654",
+    "euvd_id": "EUVD-2026-160273",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances",
+    "category": "Firewalls",
+    "added": "2026-12-28",
+    "epss": 0.0739,
+    "ransomware": "Unknown",
+    "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+    "source": "CISA + EU",
+    "score_parts": {
+      "epss": 3,
+      "recency": 30,
+      "category": 15,
+      "ransomware": 0,
+      "eu_only": 0
+    },
+    "score": 48
   },
   {
     "cveID": "CVE-2026-151754",
@@ -2318,26 +2338,6 @@
       "eu_only": 0
     },
     "score": 47
-  },
-  {
-    "cveID": "CVE-2026-152654",
-    "euvd_id": "EUVD-2026-160273",
-    "vendor": "SonicWall",
-    "product": "SMA1000 Appliances",
-    "category": "Firewalls",
-    "added": "2026-12-28",
-    "epss": 0.02702,
-    "ransomware": "Unknown",
-    "description": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
-    "source": "CISA + EU",
-    "score_parts": {
-      "epss": 1,
-      "recency": 30,
-      "category": 15,
-      "ransomware": 0,
-      "eu_only": 0
-    },
-    "score": 46
   },
   {
     "cveID": "CVE-2026-152079",
@@ -3086,7 +3086,7 @@
     "product": "PAN-OS",
     "category": "Firewalls",
     "added": "2026-05-06",
-    "epss": 0.41528,
+    "epss": 0.41982,
     "ransomware": "Unknown",
     "description": "Palo Alto Networks PAN-OS contains an out-of-bounds write vulnerability in the User-ID Authentication Portal (aka Captive Portal) service that can allow an unauthenticated attacker to execute arbitrary code with root privileges on the PA-Series and VM-Series firewalls by sending specially crafted packets.",
     "source": "CISA + EU",
